@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "title": "All you need to know: McKenna world title bill from 4pm on Friday",
+      "title_cn": "",
+      "url": "https://www.skysports.com/boxing/news/12040/13617907/aaron-mckenna-vs-jevgenijs-aleksejevs-fight-time-venue-undercard-and-how-to-watch-or-stream-live-on-sky-sports",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-11-30T06:00:00+00:00",
+      "score": 26.0,
+      "keywords": [
+        "Kenna",
+        "need",
+        "know",
+        "McKenna",
+        "world",
+        "title"
+      ],
+      "summary": "All you need to know ahead of Aaron McKenna&#8217;s world middleweight title fight this Friday on Sky Sports .",
+      "summary_cn": "",
+      "fetched_at": "2026-11-30T07:53:26.977742+00:00"
+    },
+    {
+      "title": "Papers: Man City rivals want owners forced to sell club",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/news/12040/13618258/manchester-city-transfer-news-premier-league-rivals-want-owners-forced-to-sell-club-over-financial-rule-breaches",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-11-30T07:00:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Man City",
+        "Papers",
+        "City",
+        "rivals",
+        "want",
+        "owners"
+      ],
+      "summary": "The top stories and transfer rumours from Monday's newspapers...",
+      "summary_cn": "",
+      "fetched_at": "2026-11-30T07:53:26.977742+00:00"
+    },
+    {
+      "title": "In-form McBurnie leading 'surprise package' Hull's rise",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-11-30T07:37:15+00:00",
+      "score": 25.0,
+      "keywords": [
+        "form",
+        "McBurnie",
+        "leading",
+        "surprise",
+        "package",
+        "Hull"
+      ],
+      "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
+      "summary_cn": "",
+      "fetched_at": "2026-11-30T07:53:26.977742+00:00"
+    },
+    {
       "title": "Furious Man City release statement over ‘a number of decisions made by the officials’ during controversial Arsenal draw",
       "title_cn": "",
       "url": "https://www.thesun.co.uk/sport/41203906/man-city-statement-decisions-officials-arsenal-draw/",
@@ -39676,66 +39736,6 @@
       "summary": "Plymouth's lesser known team, Plymouth Parkway, are bidding to reach round one of the FA Cup for the first time.",
       "summary_cn": "",
       "fetched_at": "2026-10-16T12:19:04.739950+00:00"
-    },
-    {
-      "title": "Rugby League World Cup 2026: Samoa rout France in men's competition",
-      "title_cn": "",
-      "url": "https://www.skysports.com/rugby-league/live-blog/12040/13599564/rugby-league-world-cup-2026-reports-news-scores-fixtures-from-across-the-mens-womens-and-wheelchair-tournaments",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-16T11:00:00+00:00",
-      "score": 20.0,
-      "keywords": [
-        "Rugby",
-        "League",
-        "World",
-        "Samoa",
-        "rout",
-        "France"
-      ],
-      "summary": "",
-      "summary_cn": "",
-      "fetched_at": "2026-10-16T12:19:04.739950+00:00"
-    },
-    {
-      "title": "Non-league kid, 18, called up to national team by World Cup hero despite playing for NINTH-TIER club",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40707609/non-league-mohammed-mahe-khan-moulton-bangladesh/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-16T10:27:55+00:00",
-      "score": 20.0,
-      "keywords": [
-        "league",
-        "called",
-        "national",
-        "team",
-        "World",
-        "hero"
-      ],
-      "summary": "A LITTLE-KNOWN non-league teenager is set to make his senior international debut after receiving a shock call-up. English-born Mohammed Mahe Khan, 18, plays his club football for Moulton in the United Counties League Premier Division South - the NINTH TIER of English football. But Bangladesh boss Th",
-      "summary_cn": "",
-      "fetched_at": "2026-10-16T12:19:04.739950+00:00"
-    },
-    {
-      "title": "The rapid rise of a former art dealer to Europe's hottest young manager",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmde8l07569no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-16T06:28:10+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Brighton",
-        "Manchester United",
-        "young",
-        "rapid",
-        "rise",
-        "former"
-      ],
-      "summary": "How Brighton's Fabian Hurzeler has gone from Germany's fifth tier to being reportedly of interest to Manchester United.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-16T07:00:19.624836+00:00"
     }
   ]
 }
