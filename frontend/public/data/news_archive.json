@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "title": "McKenna: I am the best middleweight in the world!",
+      "title_cn": "",
+      "url": "https://www.skysports.com/boxing/news/12040/13619752/aaron-mckenna-declares-ahead-of-riyadh-fight-i-am-the-best-middleweight-in-the-world-and-this-is-a-chance-again-to-prove-it",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-12-04T06:00:00+00:00",
+      "score": 26.0,
+      "keywords": [
+        "Kenna",
+        "McKenna",
+        "best",
+        "middleweight",
+        "world"
+      ],
+      "summary": "Aaron McKenna is an unbeaten world champion, but is convinced no one has really seen how good he can be.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-04T07:43:37.518166+00:00"
+    },
+    {
+      "title": "The quickest FA Cup goal that will never be watched back",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-04T06:35:58+00:00",
+      "score": 25.0,
+      "keywords": [
+        "quickest",
+        "goal",
+        "never",
+        "watched",
+        "back"
+      ],
+      "summary": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever scored in the competition.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-04T07:43:37.518166+00:00"
+    },
+    {
+      "title": "Garrett injured as Rams suffer playoffs setback with loss to Chiefs",
+      "title_cn": "",
+      "url": "https://www.skysports.com/nfl/news/12040/13619800/kansas-city-chiefs-beat-los-angeles-rams-17-10-as-myles-garrett-leaves-game-injured",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-12-04T07:00:00+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Garrett",
+        "injured",
+        "Rams",
+        "suffer",
+        "playoffs",
+        "setback"
+      ],
+      "summary": "The Los Angeles Rams suffered a setback in their playoff push with a 17-10 defeat at home to the Kansas City Chiefs, in which the Rams also lost star pass rusher Myles Garrett late on to injury.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-04T07:43:37.518166+00:00"
+    },
+    {
       "title": "Man Utd set date to appoint new director after Jason Wilcox axe in huge hint to January transfer business",
       "title_cn": "",
       "url": "https://www.thesun.co.uk/sport/41249807/man-utd-appoint-new-director-after-jason-wilcox-axe/",
@@ -39668,66 +39726,6 @@
         "door"
       ],
       "summary": "Manchester United will look at trying to strengthen in the January transfer window, according to head coach Michael Carrick, as the club draw up plans to improve the defence over the next year.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-17T09:09:50.641160+00:00"
-    },
-    {
-      "title": "'I had so many medals under the bed' - Green on Chelsea success",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj5ynpgzly7no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-17T07:16:49+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Chelsea",
-        "Green",
-        "many",
-        "medals",
-        "under",
-        "success"
-      ],
-      "summary": "When Paul Green left Chelsea after 13 years, he had achieved so much success that the majority of his medals were hidden away in a box under the bed.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-17T09:09:50.641160+00:00"
-    },
-    {
-      "title": "Farke defends under-fire Carrick, Manchester City in action, Premier League buildup, and more – matchday live",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/live/2026/oct/17/manchester-city-in-action-premier-league-buildup-and-more-matchday-live",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-10-17T08:42:51+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Manchester City",
-        "Manchester United",
-        "Carrick",
-        "Michael Carrick",
-        "Farke",
-        "defends"
-      ],
-      "summary": "⚽️ News, discussion and buildup to Saturday’s action ⚽️ Premier League: 10 things to look out for | Mail us Michael Carrick returned his most impressive performance precisely when required as he took questions in the midst of the first crisis engulfing him as Manchester United’s manager. Continue re",
-      "summary_cn": "",
-      "fetched_at": "2026-10-17T09:09:50.641160+00:00"
-    },
-    {
-      "title": "Chelsea have ‘practically’ signed Gessime Yassine from Strasbourg as transfer revealed by legendary former Blues coach",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40716533/chelsea-sign-gessime-yassine-strasbourg-lollichon/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-17T09:03:44+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Chelsea",
-        "stone",
-        "young",
-        "practically",
-        "signed",
-        "Gessime"
-      ],
-      "summary": "A LEGENDARY former Chelsea coach has claimed that the Blues have 'practically' signed a talented wonderkid. The Blues have made the recruitment of young stars a cornerstone of their transfer strategy in recent years. And that trend continues as they reportedly line up a swap for 20-year-old Strasbou",
       "summary_cn": "",
       "fetched_at": "2026-10-17T09:09:50.641160+00:00"
     }
