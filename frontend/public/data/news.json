@@ -1,59 +1,457 @@
 {
-  "updated_at": "2026-12-04T07:43:37.557352+00:00",
+  "updated_at": "2026-12-04T16:50:42.586969+00:00",
   "items": [
     {
-      "title": "McKenna: I am the best middleweight in the world!",
+      "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
       "title_cn": "",
-      "url": "https://www.skysports.com/boxing/news/12040/13619752/aaron-mckenna-declares-ahead-of-riyadh-fight-i-am-the-best-middleweight-in-the-world-and-this-is-a-chance-again-to-prove-it",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-04T15:14:51+00:00",
+      "score": 39.0,
+      "keywords": [
+        "Manchester United",
+        "Fernandes",
+        "Bruno Fernandes",
+        "needs",
+        "show",
+        "calmness"
+      ],
+      "summary": "Manchester United manager Mauricio Pochettino has told captain Bruno Fernandes he needs to improve his manners when speaking to match officials.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Pochettino tells Bruno Fernandes to ‘improve his manners’ as Man Utd captain’s X-rated rant to referee is revealed",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41265791/man-utd-fernandes-news-latest/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-04T15:02:19+00:00",
+      "score": 39.0,
+      "keywords": [
+        "Manchester United",
+        "Newcastle",
+        "Man Utd",
+        "Fernandes",
+        "Bruno Fernandes",
+        "Pochettino"
+      ],
+      "summary": "MAURICIO POCHETTINO admits Manchester United captain Bruno Fernandes can “improve his manners” when dealing with referees. Fernandes was strictly ordered to head down the tunnel by fourth official Robert Madley after United’s 2-1 defeat at Newcastle on Wednesday evening. The 32-year-old sniped at Ma",
+      "summary_cn": ""
+    },
+    {
+      "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2026-12-04T16:40:45+00:00",
+      "score": 33.0,
+      "keywords": [
+        "Liverpool",
+        "Pochettino",
+        "United",
+        "best",
+        "mental",
+        "state"
+      ],
+      "summary": "⚽ All the latest football news going into the weekend ⚽ Fixtures | Tables | Ten things to look out for | Mail Gregg The weekend’s FA Cup fixtures here. Friday 4 December 7.30pm – Wimborne Town v Bradford City 7.45pm – Wycombe Wanderers v MK Dons 3pm – Chesterfield v Cheltenham Town 3pm – Wigan Athle",
+      "summary_cn": ""
+    },
+    {
+      "title": "Everton latest: No fresh injury concerns as Tarkowski serves final game of ban",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
       "source": "Sky Sports",
       "tier": 2,
-      "published": "2026-12-04T06:00:00+00:00",
+      "published": "2026-12-04T14:56:00+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Everton",
+        "Tarkowski",
+        "latest",
+        "fresh",
+        "injury",
+        "concerns"
+      ],
+      "summary": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "'No plans' to loan out teenager Dowman - Arteta",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-04T16:00:12+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Arsenal",
+        "Mikel Arteta",
+        "Mikel",
+        "Arteta",
+        "plans",
+        "loan"
+      ],
+      "summary": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2026-12-04T15:32:24+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Liverpool",
+        "Virgil van Dijk",
+        "Dijk",
+        "feels",
+        "club",
+        "museum"
+      ],
+      "summary": "Captain organised tour for entire first-team squad Trey Nyoni rewarded for form with six-year contract Virgil van Dijk has explained his thinking behind organising a visit to Liverpool’s museum for the first-team squad, saying he hopes new players will draw inspiration from the six European Cups on ",
+      "summary_cn": ""
+    },
+    {
+      "title": "Injuries & suspensions update for Gameweek 13: Latest news on Marcus Tavernier, Elliot Anderson",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41265563/fantasy-gameweek-injuries-suspensions-update-tavernier-anderson/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-04T15:45:29+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Brighton",
+        "Bournemouth",
+        "Anderson",
+        "Injuries",
+        "suspensions",
+        "update"
+      ],
+      "summary": "DREAM TEAM brings you all the latest injury, suspension and availability news ahead of Gameweek 13. 21.7%-owned Marcus Tavernier was limited to a second-half cameo against Brighton in midweek due to illness but is expected to start for Bournemouth against Hull this weekend. Alex Scott is thought to ",
+      "summary_cn": ""
+    },
+    {
+      "title": "Beer-loving electrician known as ‘Pie Man’ by his team-mates cooking up one of FA Cup’s biggest ever shocks",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41212338/wimborne-bradford-fa-cup-draw/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-04T15:03:36+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Walker",
+        "Beer",
+        "loving",
+        "electrician",
+        "known",
+        "team"
+      ],
+      "summary": "WIMBORNE’S ‘Pie Man’ Billy Walker is waiting to serve up a meaty FA Cup welcome for Bradford tonight. And the beer-loving electrician cannot wait for the sparks to fly in Dorset when the competition’s lowest-ranked side take on the League One giants. Wimborne — who play in the seventh-tier Southern ",
+      "summary_cn": ""
+    },
+    {
+      "title": "PSG tickets and hotel packages from just £319pp and watch Ligue 1 match at Parc des Princes in Paris",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/39584577/paris-saint-germain-psg-ticket-hotel-packages-ligue/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-04T15:18:20+00:00",
+      "score": 28.0,
+      "keywords": [
+        "tickets",
+        "hotel",
+        "packages",
+        "watch",
+        "Ligue",
+        "match"
+      ],
+      "summary": "FANS can visit the city of Paris and watch one of the best teams in world football for an incredible deal. Official ticket and hotel packages to watch Champions League winners Paris Saint-Germain have gone on sale. See PSG live Supporters have a golden opportunity to experience the iconic Parc des P",
+      "summary_cn": ""
+    },
+    {
+      "title": "McKenna vs Aleksejevs LIVE! Teenager Animashaun wins after Martin bites Sirenko",
+      "title_cn": "",
+      "url": "https://www.skysports.com/boxing/live-blog/12040/13619950/aaron-mckenna-vs-jevgenijs-aleksejevs-boxing-fight-night-updates-results-stream-and-highlights-from-zuffa-boxing-14",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-12-04T16:00:00+00:00",
       "score": 26.0,
       "keywords": [
         "Kenna",
         "McKenna",
-        "best",
-        "middleweight",
-        "world"
+        "Aleksejevs",
+        "LIVE",
+        "Teenager",
+        "Animashaun"
       ],
-      "summary": "Aaron McKenna is an unbeaten world champion, but is convinced no one has really seen how good he can be.",
+      "summary": "",
       "summary_cn": ""
     },
     {
-      "title": "The quickest FA Cup goal that will never be watched back",
+      "title": "Scot Prem: O'Neill discusses January transfer plans as Osmand blow revealed",
       "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-12-04T06:35:58+00:00",
-      "score": 25.0,
-      "keywords": [
-        "quickest",
-        "goal",
-        "never",
-        "watched",
-        "back"
-      ],
-      "summary": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever scored in the competition.",
-      "summary_cn": ""
-    },
-    {
-      "title": "Garrett injured as Rams suffer playoffs setback with loss to Chiefs",
-      "title_cn": "",
-      "url": "https://www.skysports.com/nfl/news/12040/13619800/kansas-city-chiefs-beat-los-angeles-rams-17-10-as-myles-garrett-leaves-game-injured",
+      "url": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
       "source": "Sky Sports",
       "tier": 2,
-      "published": "2026-12-04T07:00:00+00:00",
+      "published": "2026-12-04T15:27:00+00:00",
+      "score": 26.0,
+      "keywords": [
+        "Osman",
+        "Neill",
+        "Scot",
+        "Prem",
+        "discusses",
+        "January"
+      ],
+      "summary": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-04T15:37:59+00:00",
+      "score": 26.0,
+      "keywords": [
+        "Neill",
+        "wants",
+        "January",
+        "signings",
+        "boost",
+        "physically"
+      ],
+      "summary": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.",
+      "summary_cn": ""
+    },
+    {
+      "title": "NI 'heading in the right direction' - McGinn",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-04T15:25:24+00:00",
+      "score": 26.0,
+      "keywords": [
+        "McGinn",
+        "Ireland",
+        "heading",
+        "right",
+        "direction"
+      ],
+      "summary": "The memories of Euro 2016 will be difficult for Northern Ireland to top, but Niall McGinn believes there could be plenty more special moments coming up.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-04T14:58:17+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Bournemouth",
+        "Time",
+        "bring",
+        "players",
+        "gameweek",
+        "dilemmas"
+      ],
+      "summary": "Are Bournemouth players the wise investment in your FPL team this weekend? BBC Sport FPL expert Heisenberg considers the dilemmas for gameweek 14.",
+      "summary_cn": ""
+    },
+    {
+      "title": "How Brighton-style data helped Swans hire new boss",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-04T15:26:14+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Brighton",
+        "style",
+        "data",
+        "helped",
+        "Swans",
+        "hire"
+      ],
+      "summary": "Who is Freyr Alexandersson? Swansea City's new head coach introduces himself - and the Swans explain how a Brighton-inspired data company helped them find him.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Leicester 'still need healing' after struggles - Martin",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5g8z0yy9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-04T15:16:36+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Leicester",
+        "still",
+        "need",
+        "healing",
+        "struggles",
+        "Martin"
+      ],
+      "summary": "Leicester City manager Russell Martin says the one-time Premier League title winners are \"still healing\" in League One after back-to-back relegations.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Football Daily | The Championship is still absolutely box office – dive in!",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2026/dec/04/the-championship-football-daily-newsletter",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2026-12-04T15:59:03+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Football",
+        "Daily",
+        "Championship",
+        "still",
+        "absolutely",
+        "office"
+      ],
+      "summary": "Sign up now! Sign up now! Sign up now? Sign up now! With more charges than an electric car convention hanging over it, the Premier League title race is cooked, chalked, finished – for this season at least. For someone that relentlessly claimed they “don’t care about the noise” earlier this season, E",
+      "summary_cn": ""
+    },
+    {
+      "title": "F1 season finale, big Premier League derbies and NFL action – follow with us",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/sport/2026/dec/04/f1-season-finale-big-premier-league-derbies-and-nfl-action-follow-with-us",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2026-12-04T16:19:45+00:00",
+      "score": 25.0,
+      "keywords": [
+        "season",
+        "finale",
+        "Premier",
+        "League",
+        "derbies",
+        "action"
+      ],
+      "summary": "Here’s how to follow along with our coverage – the finest writing and up-to-the-minute reports Continue reading...",
+      "summary_cn": ""
+    },
+    {
+      "title": "Wales ready to deliver in World Cup play-off",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-04T16:19:28+00:00",
       "score": 20.0,
       "keywords": [
-        "Garrett",
-        "injured",
-        "Rams",
-        "suffer",
-        "playoffs",
-        "setback"
+        "Wales",
+        "ready",
+        "deliver",
+        "World",
+        "play"
       ],
-      "summary": "The Los Angeles Rams suffered a setback in their playoff push with a 17-10 defeat at home to the Kansas City Chiefs, in which the Rams also lost star pass rusher Myles Garrett late on to injury.",
+      "summary": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history.",
+      "summary_cn": ""
+    },
+    {
+      "title": "No Italian scorer in Serie A - a quirk or a warning?",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-04T16:26:00+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Italian",
+        "scorer",
+        "Serie",
+        "quirk",
+        "warning"
+      ],
+      "summary": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?",
+      "summary_cn": ""
+    },
+    {
+      "title": "Former Leeds star, 37, who marked Ronaldinho now a WAITER after ‘hitting rock bottom’",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41265078/leeds-giuseppe-bellusci-waiter-serie-a-ronaldinho/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-04T15:45:26+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Former",
+        "Leeds",
+        "star",
+        "marked",
+        "Ronaldinho",
+        "WAITER"
+      ],
+      "summary": "EX-LEEDS ace Giuseppe Bellusci hit \"rock bottom\" just a few years after sharing the spotlight with the legendary Ronaldinho and now works as a WAITER. Bellusci, 37, amassed a staggering 135 Serie A appearances following a near decade-long stint in Italy's top flight with the likes of Ascoli, Catania",
+      "summary_cn": ""
+    },
+    {
+      "title": "Footballer dies aged 23 after collapsing while playing tennis as tributes pour in during ‘time of great sorrow’",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41266029/football-alessandro-scialanga-dies-tennis-lecce-serie-a/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-04T15:43:08+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Footballer",
+        "dies",
+        "aged",
+        "collapsing",
+        "while",
+        "playing"
+      ],
+      "summary": "FOOTBALLER Alessandro Scialanga tragically died at the age of 23 after collapsing while playing tennis with a friend. Scialanga used to play in Serie A side Lecce's youth set-up before moving to the United States in 2023 to pursue a university degree. According to The Star, the left-back was playing",
+      "summary_cn": ""
+    },
+    {
+      "title": "Barcelona tickets and 2-night hotel deals from £309pp for big match at the iconic Nou Camp",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/39805720/barcelona-live-spain-match-ticket-hotel-nou-camp/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-04T15:16:40+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Barcelona",
+        "tickets",
+        "night",
+        "hotel",
+        "deals",
+        "match"
+      ],
+      "summary": "COMBINE a fun weekend in Barcelona with a match at the spectacular Nou Camp thanks to these incredible travel deals. Supporters have a golden opportunity to experience the amazing stadium and witness some of the world's most exciting football talent, including Lamine Yamal, Pedri, Raphinha and Antho",
+      "summary_cn": ""
+    },
+    {
+      "title": "Inter Milan tickets and two-night hotel deals for Serie A games at legendary San Siro from just £229pp",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/40048025/inter-milan-tickets-hotel-san-siro-packages/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-04T15:15:33+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Inter",
+        "Milan",
+        "tickets",
+        "night",
+        "hotel",
+        "deals"
+      ],
+      "summary": "FOOTBALL lovers should experience the spine-tingling atmosphere of the legendary San Siro stadium before it gets demolished. Devotees of the beautiful game can enjoy fantastic ticket and hotel match breaks to see Inter Milan at the world-famous San Siro. See Inter Milan in the San Siro They are perf",
       "summary_cn": ""
     }
   ]
