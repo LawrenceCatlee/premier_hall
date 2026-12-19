@@ -1,6 +1,343 @@
 {
   "items": [
     {
+      "title": "Liverpool v Tottenham: Premier League – live",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2026-12-19T19:32:42+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Brentford",
+        "Liverpool",
+        "Newcastle",
+        "Tottenham",
+        "Rodri",
+        "Fernandes"
+      ],
+      "summary": "⚽ Premier League updates from the 5.30pm GMT kick-off ⚽ Brentford 1-4 Newcastle report | Live scores | Mail Scott Roberto De Zerbi talks to Sky Sports. “[Mateus Fernandes] is a good player like Rodrigo Bentancur … they are both good players … I have decided before the game what type the game will be",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2026-12-19T17:57:40+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Bournemouth",
+        "Antonio",
+        "Silva",
+        "Sakamoto",
+        "grabs",
+        "late"
+      ],
+      "summary": "Will Bournemouth’s season of wild fluctuations continue? Bookending an 11-game winning run, two winless sequences, and the latest now extends to six matches. Dogged, determined Coventry dug out a late leveller to Antonio Silva’s header via Tatsuhiro Sakamoto. It added to another statistical anomaly ",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "'England's greatest batter and bloke' - Anderson backs Root to pass Tendulkar",
+      "title_cn": "",
+      "url": "https://www.skysports.com/cricket/news/12040/13625864/england-captain-joe-root-will-pass-sachin-tendulkar-as-leading-all-time-test-run-scorer-says-sir-james-anderson",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-12-19T18:00:00+00:00",
+      "score": 26.0,
+      "keywords": [
+        "Anderson",
+        "stone",
+        "James",
+        "England",
+        "greatest",
+        "batter"
+      ],
+      "summary": "James Anderson has backed his former team-mate Joe Root to pass Sachin Tendulkar as the leading Test run-scorer of all time after the England captain reached another milestone with a superb century against South Africa.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "The Rangers 'revelation' who trains in his local park",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T18:49:48+00:00",
+      "score": 26.0,
+      "keywords": [
+        "young",
+        "Rangers",
+        "revelation",
+        "trains",
+        "local",
+        "park"
+      ],
+      "summary": "Kim Min-Su's influence on Rangers is beginning to tell and the youngster is making his presence felt around Glasgow, too.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-12-19T19:25:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Liverpool",
+        "Tottenham",
+        "Spurs",
+        "Gakpo",
+        "hits",
+        "double"
+      ],
+      "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T19:24:58+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Liverpool",
+        "Tottenham",
+        "Spurs",
+        "Gakpo",
+        "stars",
+        "while"
+      ],
+      "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T18:46:10+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Manchester City",
+        "Man City",
+        "Donnarumma",
+        "slips",
+        "again",
+        "leave"
+      ],
+      "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T19:06:55+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Fulham",
+        "Best",
+        "referees",
+        "galaxy",
+        "Arbeloa",
+        "fumes"
+      ],
+      "summary": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "Clement celebrates Norwich win on call with team",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T19:24:12+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Wolves",
+        "Clement",
+        "celebrates",
+        "Norwich",
+        "call",
+        "team"
+      ],
+      "summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T18:37:44+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Brighton",
+        "Chelsea",
+        "leaders",
+        "beat",
+        "gutsy",
+        "extend"
+      ],
+      "summary": "Chelsea earn a hard-fought 2-1 win away to Brighton & Hove Albion to extend their unbeaten run in the Women's Super League to 21 matches and stay top of the table going into the winter break.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T18:37:52+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Aston Villa",
+        "Earps",
+        "saves",
+        "penalty",
+        "return",
+        "narrow"
+      ],
+      "summary": "Mary Earps saves a penalty on her return to the London City Lionesses starting XI in the WSL, as the visitors secure a narrow 1-0 win over Aston Villa.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T18:09:03+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Manchester City",
+        "Man City",
+        "City",
+        "deserved",
+        "against",
+        "complicated"
+      ],
+      "summary": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "Liverpool 2 Tottenham 1: Gakpo scores twice including late winner on return to starting XI as Reds move up to third",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41456535/liverpool-tottenham-cody-gakpo-james-maddison/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-19T19:23:34+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Liverpool",
+        "Tottenham",
+        "Spurs",
+        "Gakpo",
+        "scores",
+        "twice"
+      ],
+      "summary": "THIS was evidence of why Liverpool refused to sell Cody Gakpo to Spurs this summer. Tottenham felt they genuinely had a shot at convincing Gakpo of making the move to London as a big part of Roberto De Zerbi’s expensive rebuild. But Andoni Iraola kept hold of him and was rewarded with a double from.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "Premier League star’s Wag takes legal action against broadcaster over weight-loss jabs & breast surgery ‘lies’",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41456442/dominik-szoboszlai-wife-takes-legal-action-against-broadcaster/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-19T18:54:27+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Liverpool",
+        "Premier",
+        "League",
+        "star",
+        "takes",
+        "legal"
+      ],
+      "summary": "LIVERPOOL star Dominik Szoboszlai's wife has vowed to take legal action against a Hungarian television broadcaster. Borka Buzsik, 26, married the Reds midfielder last year and the couple have a one-year-old daughter together. Hungarian television channel TV2 aired a segment on its programme Aktiv on",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "Maresca admits he was 'shaking' after Donnarumma error vs Hull",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/news/12040/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-12-19T18:34:00+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Maresca",
+        "admits",
+        "shaking",
+        "Donnarumma",
+        "error",
+        "Hull"
+      ],
+      "summary": "Enzo Maresca admits he was \"shaking\" after Gianluigi Donnarumma's late error gifted Hull City a goal to tee up a nervy finish in the narrow 2-1 win at the Etihad Stadium.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "Watch Sportscene highlights",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00361v1?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T20:14:54+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Watch",
+        "Sportscene",
+        "highlights"
+      ],
+      "summary": "Extended highlights from the afternoon's fixtures in the Scottish Premiership.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
+      "title": "‘Absolutely awful’ – Fans react to stomach-churning knee injury as AC Milan star left writhing on floor punching turf",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41456648/mario-gila-horror-knee-injury-ac-milan-como-seriea/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-19T19:03:51+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Absolutely",
+        "awful",
+        "Fans",
+        "react",
+        "stomach",
+        "churning"
+      ],
+      "summary": "AC MILAN star Mario Gila suffered a horrendous knee injury against Como that left him writhing in pain on the turf. The Spaniard, 26, was badly hurt after being tackled by Como midfielder Maxence Caqueret. Gila was taken out by Caqueret and sent tumbling to the deck in the 24th minute. The defender ",
+      "summary_cn": "",
+      "fetched_at": "2026-12-19T19:42:05.910647+00:00"
+    },
+    {
       "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
       "title_cn": "",
       "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
@@ -39395,345 +39732,6 @@
       "summary": "MANCHESTER UNITED legend Wayne Rooney says Bruno Fernandes and Lisandro Martinez are \"selfish babies\" following their attacks on Michael Carrick and the club hierarchy. The 40-year-old also urged the players to \"look at themselves in the mirror\" following a seven-game winless run. Martinez was first",
       "summary_cn": "",
       "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "How contenders to be next Man Utd boss compare as Eddie Howe, Julian Nagelsmann and Antonio Conte all in running",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40775098/eddie-howe-nagelsmann-conte-hurzeler-man-utd-boss/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-22T21:32:04+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Manchester United",
-        "Man Utd",
-        "Michael Carrick",
-        "Carrick",
-        "Antonio",
-        "contenders"
-      ],
-      "summary": "THE prized Manchester United job could be back on LinkedIn very soon. Michael Carrick's side can lay claim to just one Premire League so far this season win as they pitch up in 13th, making it their worst league start in 40 years. Cesc Fabregas’ Como delivered the heaviest blow of the season so far.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "'A lot of points to play for' | Celtic's O'Neill still confident of EL progession",
-      "title_cn": "",
-      "url": "https://www.skysports.com/watch/video/13602514/celtic-martin-oneill-confident-of-europa-league-progression-despite-celta-vigo-defeat-a-lot-of-points-to-play-for",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-22T22:44:00+00:00",
-      "score": 26.0,
-      "keywords": [
-        "Neill",
-        "points",
-        "play",
-        "Celtic",
-        "still",
-        "confident"
-      ],
-      "summary": "Celtic manager Martin O'Neill believes they can still progress in the Europa League despite Celta Vigo inflicting their third straight defeat in this season's tournament.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "O'Neill bemoans marginal moments but are Celtic just not good enough?",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx287ekvvvpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-22T22:52:52+00:00",
-      "score": 26.0,
-      "keywords": [
-        "Neill",
-        "bemoans",
-        "marginal",
-        "moments",
-        "Celtic",
-        "good"
-      ],
-      "summary": "Martin O'Neill spoke of refereeing decisions and near misses after the Europa League defeat against Celta Vigo. But is the reality more concerning?",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "Bournemouth seal historic win over Amorim's 10-man Milan",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/bournemouth-vs-ac-milan/report/577779",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-22T22:00:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Bournemouth",
-        "seal",
-        "historic",
-        "Amorim",
-        "Milan"
-      ],
-      "summary": "Amine Adli scored a fine free-kick to cap Bournemouth's historic 3-0 win over 10-man AC Milan, which continues their brilliant start to their first-ever European campaign.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "Mateta on target as Palace draw with Besiktas in Istanbul",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/besiktas-vs-crystal-palace/report/577778",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-22T22:00:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Crystal Palace",
-        "Mateta",
-        "target",
-        "Palace",
-        "draw",
-        "Besiktas"
-      ],
-      "summary": "Jean-Philippe Mateta scored his first goal since last season's UEFA Conference League final but Crystal Palace had to settle for a 2-2 draw away at 10-man Besiktas.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "'Night they'll never forget!' - Bournemouth breeze past European giants AC Milan",
-      "title_cn": "",
-      "url": "https://www.skysports.com/watch/video/13602520/bournemouth-breeze-past-european-giants-ac-milan",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-22T23:19:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Bournemouth",
-        "Night",
-        "never",
-        "forget",
-        "breeze",
-        "past"
-      ],
-      "summary": "Sky Sports News' Mark McAdam reflects on Bournemouth's historical 3-0 victory over AC Milan in the Europa League.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "Dream night for Bournemouth - win over Milan a sign of Premier League power",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6z981p24q1eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-22T21:30:31+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Bournemouth",
-        "Dream",
-        "night",
-        "Milan",
-        "sign",
-        "Premier"
-      ],
-      "summary": "Bournemouth's 3-0 win against AC Milan further illustrated the dominance of Premier League sides against their European counterparts.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "Superman at Como & is Conte right for Man Utd?",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pj4zqk?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-22T21:58:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Man United",
-        "Man Utd",
-        "Superman",
-        "Como",
-        "Conte",
-        "right"
-      ],
-      "summary": "Como gets some love after that scoreline against Man United midweek",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "Lisandro Martinez ‘lined up for Barcelona free transfer with star expected to leave Man Utd in summer’",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40780651/lisandro-martinez-barcelona-free-transfer-man-utd/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-22T23:02:41+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Manchester United",
-        "Man Utd",
-        "Lisandro",
-        "Martinez",
-        "lined",
-        "Barcelona"
-      ],
-      "summary": "BARCELONA could attempt to sign Lisandro Martinez in a free transfer next summer, according to reports. The 28-year-old's Manchester United contract expires next summer and his future at Old Trafford is currently uncertain. Martinez publicly criticised the board last week, claiming they failed to ma",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "Celtic stunned by quick double in Europa League defeat to Celta Vigo",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/celtic-vs-celta-vigo/report/577781",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-22T22:00:00+00:00",
-      "score": 20.0,
-      "keywords": [
-        "Celtic",
-        "stunned",
-        "quick",
-        "double",
-        "Europa",
-        "League"
-      ],
-      "summary": "Celtic's Europa League hopes took another blow as Celta Vigo came from behind to inflict their third straight defeat in the competition.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "Lech Poznan 1 Sunderland 1: Ukrainian Timur Tutierov denied dream night in Europa League despite extending unbeaten run",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40780754/lech-poznan-tutierov-sunderland/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-22T22:53:16+00:00",
-      "score": 20.0,
-      "keywords": [
-        "Lech",
-        "Poznan",
-        "Sunderland",
-        "Ukrainian",
-        "Timur",
-        "Tutierov"
-      ],
-      "summary": "CRIMEAN CANNONBALL Timur Tutierov was denied a dream night as Lech Poznan ended Sunderland’s rampant start to the Europa League. The Ukrainian forward’s goal after just 78 SECONDS looked to be enough to earn a third-straight win in the competition. But substitute Leo Bengtsson came to the Polish sid",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T23:12:48.455744+00:00"
-    },
-    {
-      "title": "Fernandes has home burgled while in Italy with Man Utd",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vz19p41x8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-22T18:04:21+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Manchester United",
-        "Man Utd",
-        "Fernandes",
-        "Bruno Fernandes",
-        "home",
-        "burgled"
-      ],
-      "summary": "Manchester United captain Bruno Fernandes had his home burgled on Wednesday while he was in Italy for his club's Champions League game against Como.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T19:56:31.435073+00:00"
-    },
-    {
-      "title": "Next in line? Main contenders for the Manchester United hot seat",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/2026/oct/22/contenders-manchester-united-next-manager-michael-carrick",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-10-22T18:32:32+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Manchester City",
-        "Manchester United",
-        "Michael Carrick",
-        "Carrick",
-        "Next",
-        "line"
-      ],
-      "summary": "With Michael Carrick’s future at Old Trafford a matter of some debate, we examine the credentials of those who could succeed him The German was of interest to Manchester City while Omar Berrada was part of the hierarchy on the other side of town. He is highly thought of and would come with an impres",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T19:56:31.435073+00:00"
-    },
-    {
-      "title": "Ruben Amorim has touchline meltdown as AC Milan keeper is given bizarre red card against Bournemouth",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40779653/ruben-amorim-mike-maignan-red-card-bournemouth-ac-milan/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-22T19:38:10+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Manchester United",
-        "Bournemouth",
-        "given",
-        "Ruben",
-        "Amorim",
-        "touchline"
-      ],
-      "summary": "FORMER Manchester United chief Ruben Amorim made a nightmare return to England - as AC Milan keeper Mike Maignan saw red following a moment of madness. The Italian giants had jetted into Bournemouth for a crunch clash in the Europa League. And, with the Cherries already leading through Justin Kluive",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T19:56:31.435073+00:00"
-    },
-    {
-      "title": "How Bruno Fernandes went rogue by ignoring Michael Carrick’s tactics in Man Utd’s 4-1 mauling at Como",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40779022/bruno-fernandes-rogue-michael-carrick-tactics-como-man-utd/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-22T18:47:57+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Manchester United",
-        "Man Utd",
-        "Fernandes",
-        "Michael Carrick",
-        "Bruno Fernandes",
-        "Carrick"
-      ],
-      "summary": "BRUNO FERNANDES called out Michael Carrick's tactics after Manchester United suffered a humiliating 4-1 loss to Como last night. The United captain, who was hauled off in the second half, appeared to put the loss down to the head coach's approach as the club's winless run extended to seven games. Me",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T19:56:31.435073+00:00"
-    },
-    {
-      "title": "‘Any chance of doing your job, lads?’ – Man Utd rebels Bruno Fernandes and Lisandro Martinez slammed by Prem legend",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40778972/man-utd-bruno-fernandes-lisandro-martinez-alan-shearer/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-22T18:28:58+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Manchester United",
-        "Man Utd",
-        "ALAN SHEARER",
-        "Fernandes",
-        "Michael Carrick",
-        "Bruno Fernandes"
-      ],
-      "summary": "ALAN SHEARER lambasted Manchester United rebels Bruno Fernandes and Lisandro Martinez after they slammed club chiefs and under-fire manager Michael Carrick amid another turbulent season. United are enduring their worst start to a campaign in 40 years as they have only won two out of their first 11 m",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T19:56:31.435073+00:00"
-    },
-    {
-      "title": "What cost England in epic as 'box office' Brook's 'genius' goes to waste?",
-      "title_cn": "",
-      "url": "https://www.skysports.com/cricket/news/12040/13602444/what-cost-england-in-odi-run-fest-vs-sri-lanka-as-harry-brooks-genius-double-century-has-no-value-whatsoever",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-22T20:00:00+00:00",
-      "score": 26.0,
-      "keywords": [
-        "given",
-        "cost",
-        "England",
-        "epic",
-        "office",
-        "Brook"
-      ],
-      "summary": "At the halfway stage, most people would have given Sri Lanka no chance.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-22T19:56:31.435073+00:00"
     }
   ]
 }

@@ -1,304 +1,324 @@
 {
-  "updated_at": "2026-12-19T15:47:08.386487+00:00",
+  "updated_at": "2026-12-19T19:42:05.943789+00:00",
   "items": [
     {
-      "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
+      "title": "Liverpool v Tottenham: Premier League – live",
       "title_cn": "",
-      "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
-      "source": "Sky Sports",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+      "source": "The Guardian",
       "tier": 2,
-      "published": "2026-12-19T14:20:00+00:00",
+      "published": "2026-12-19T19:32:42+00:00",
       "score": 31.0,
       "keywords": [
         "Brentford",
+        "Liverpool",
         "Newcastle",
-        "Harvey Barnes",
-        "Barnes",
+        "Tottenham",
+        "Rodri",
+        "Fernandes"
+      ],
+      "summary": "⚽ Premier League updates from the 5.30pm GMT kick-off ⚽ Brentford 1-4 Newcastle report | Live scores | Mail Scott Roberto De Zerbi talks to Sky Sports. “[Mateus Fernandes] is a good player like Rodrigo Bentancur … they are both good players … I have decided before the game what type the game will be",
+      "summary_cn": ""
+    },
+    {
+      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2026-12-19T17:57:40+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Bournemouth",
+        "Antonio",
+        "Silva",
+        "Sakamoto",
+        "grabs",
+        "late"
+      ],
+      "summary": "Will Bournemouth’s season of wild fluctuations continue? Bookending an 11-game winning run, two winless sequences, and the latest now extends to six matches. Dogged, determined Coventry dug out a late leveller to Antonio Silva’s header via Tatsuhiro Sakamoto. It added to another statistical anomaly ",
+      "summary_cn": ""
+    },
+    {
+      "title": "'England's greatest batter and bloke' - Anderson backs Root to pass Tendulkar",
+      "title_cn": "",
+      "url": "https://www.skysports.com/cricket/news/12040/13625864/england-captain-joe-root-will-pass-sachin-tendulkar-as-leading-all-time-test-run-scorer-says-sir-james-anderson",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-12-19T18:00:00+00:00",
+      "score": 26.0,
+      "keywords": [
+        "Anderson",
+        "stone",
+        "James",
+        "England",
+        "greatest",
+        "batter"
+      ],
+      "summary": "James Anderson has backed his former team-mate Joe Root to pass Sachin Tendulkar as the leading Test run-scorer of all time after the England captain reached another milestone with a superb century against South Africa.",
+      "summary_cn": ""
+    },
+    {
+      "title": "The Rangers 'revelation' who trains in his local park",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T18:49:48+00:00",
+      "score": 26.0,
+      "keywords": [
+        "young",
+        "Rangers",
+        "revelation",
+        "trains",
+        "local",
+        "park"
+      ],
+      "summary": "Kim Min-Su's influence on Rangers is beginning to tell and the youngster is making his presence felt around Glasgow, too.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-12-19T19:25:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Liverpool",
+        "Tottenham",
+        "Spurs",
+        "Gakpo",
         "hits",
         "double"
       ],
-      "summary": "Harvey Barnes&#8217; double helped Newcastle to a 4-1 turnaround win at 10-man Brentford, who had led 1-0 before Caoimhin Kelleher&#8217;s red card.",
+      "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
       "summary_cn": ""
     },
     {
-      "title": "Brentford 1 Newcastle 4: Kelleher’s straight red sees Bees crumble after Barnes double as hosts miss chance to go second",
+      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
       "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/41445894/brentford-1-newcastle-4-match-report-harvey-barnes/",
-      "source": "The Sun",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
       "tier": 2,
-      "published": "2026-12-19T14:27:58+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Brentford",
-        "Brighton",
-        "Liverpool",
-        "Newcastle",
-        "Barnes",
-        "Kelleher"
-      ],
-      "summary": "BRENTFORD would be dangerous if they could keep 11 men on the pitch. But Newcastle were lethal after home goalkeeper Caoimhin Kelleher became the latest Bee to be sent off before the break. Keith Andrews’ side went on to lose against both Liverpool and Brighton after the dismissals of Yahor Yarmoliu",
-      "summary_cn": ""
-    },
-    {
-      "title": "Millwall hit back to hold Charlton in South London derby",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/millwall-vs-charlton-athletic/report/560755",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-12-19T14:00:00+00:00",
-      "score": 26.0,
-      "keywords": [
-        "Charlton",
-        "Millwall",
-        "back",
-        "hold",
-        "South",
-        "London"
-      ],
-      "summary": "Ten-man Charlton clung on for a 1-1 draw at Millwall in what was a fiery south London derby in the Sky Bet Championship.",
-      "summary_cn": ""
-    },
-    {
-      "title": "Bournemouth pushing for opener vs Coventry LIVE!",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-12-19T14:48:00+00:00",
+      "published": "2026-12-19T19:24:58+00:00",
       "score": 25.0,
       "keywords": [
-        "Bournemouth",
-        "pushing",
-        "opener",
-        "Coventry",
-        "LIVE"
+        "Liverpool",
+        "Tottenham",
+        "Spurs",
+        "Gakpo",
+        "stars",
+        "while"
       ],
-      "summary": "",
+      "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
       "summary_cn": ""
     },
     {
-      "title": "Earps saves ANOTHER penalty in London City win at Villa",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
       "title_cn": "",
-      "url": "https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840",
-      "source": "Sky Sports",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
       "tier": 2,
-      "published": "2026-12-19T15:30:00+00:00",
+      "published": "2026-12-19T18:46:10+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Manchester City",
+        "Man City",
+        "Donnarumma",
+        "slips",
+        "again",
+        "leave"
+      ],
+      "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "summary_cn": ""
+    },
+    {
+      "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T19:06:55+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Fulham",
+        "Best",
+        "referees",
+        "galaxy",
+        "Arbeloa",
+        "fumes"
+      ],
+      "summary": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Clement celebrates Norwich win on call with team",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T19:24:12+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Wolves",
+        "Clement",
+        "celebrates",
+        "Norwich",
+        "call",
+        "team"
+      ],
+      "summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
+      "summary_cn": ""
+    },
+    {
+      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T18:37:44+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Brighton",
+        "Chelsea",
+        "leaders",
+        "beat",
+        "gutsy",
+        "extend"
+      ],
+      "summary": "Chelsea earn a hard-fought 2-1 win away to Brighton & Hove Albion to extend their unbeaten run in the Women's Super League to 21 matches and stay top of the table going into the winter break.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T18:37:52+00:00",
       "score": 25.0,
       "keywords": [
         "Aston Villa",
         "Earps",
         "saves",
-        "ANOTHER",
         "penalty",
-        "London"
+        "return",
+        "narrow"
       ],
-      "summary": "Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa in the WSL.",
+      "summary": "Mary Earps saves a penalty on her return to the London City Lionesses starting XI in the WSL, as the visitors secure a narrow 1-0 win over Aston Villa.",
       "summary_cn": ""
     },
     {
-      "title": "Chelsea edge past Brighton to extend WSL lead ahead of winter break",
+      "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
       "title_cn": "",
-      "url": "https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
-      "source": "Sky Sports",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
       "tier": 2,
-      "published": "2026-12-19T14:00:00+00:00",
+      "published": "2026-12-19T18:09:03+00:00",
       "score": 25.0,
       "keywords": [
-        "Brighton",
-        "Chelsea",
-        "edge",
-        "past",
-        "extend",
-        "lead"
+        "Manchester City",
+        "Man City",
+        "City",
+        "deserved",
+        "against",
+        "complicated"
       ],
-      "summary": "Chelsea finished 2026 with a narrow 2-1 win at Brighton in the WSL, maintaining their unbeaten run this season and their spot at the top of the table over Christmas.",
+      "summary": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
       "summary_cn": ""
     },
     {
-      "title": "Mavropanos scores again as West Ham win at Birmingham",
+      "title": "Liverpool 2 Tottenham 1: Gakpo scores twice including late winner on return to starting XI as Reds move up to third",
       "title_cn": "",
-      "url": "https://www.skysports.com/football/birmingham-city-vs-west-ham-united/report/560750",
-      "source": "Sky Sports",
+      "url": "https://www.thesun.co.uk/sport/41456535/liverpool-tottenham-cody-gakpo-james-maddison/",
+      "source": "The Sun",
       "tier": 2,
-      "published": "2026-12-19T14:00:00+00:00",
+      "published": "2026-12-19T19:23:34+00:00",
       "score": 25.0,
       "keywords": [
-        "West Ham",
-        "Mavropanos",
+        "Liverpool",
+        "Tottenham",
+        "Spurs",
+        "Gakpo",
         "scores",
-        "again",
-        "West",
-        "Birmingham"
+        "twice"
       ],
-      "summary": "West Ham put their recent away-day blues behind them to beat Birmingham 2-0 in the Championship at St Andrew's.",
+      "summary": "THIS was evidence of why Liverpool refused to sell Cody Gakpo to Spurs this summer. Tottenham felt they genuinely had a shot at convincing Gakpo of making the move to London as a big part of Roberto De Zerbi’s expensive rebuild. But Andoni Iraola kept hold of him and was rewarded with a double from.",
       "summary_cn": ""
     },
     {
-      "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
+      "title": "Premier League star’s Wag takes legal action against broadcaster over weight-loss jabs & breast surgery ‘lies’",
       "title_cn": "",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-12-19T15:34:48+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Fulham",
-        "Manchester City",
-        "Nottingham Forest",
-        "Man City",
-        "Forest",
-        "Manchester"
-      ],
-      "summary": "⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Rayan Cherki starts a Premier League game for the first time since City’s defeat at Nottingham Forest on 7 November. Hull bring in Mohamed Belloumi for the injured Oli McBurnie. Man City (4-2-3-1) Donnarumma;",
-      "summary_cn": ""
-    },
-    {
-      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-12-19T14:37:51+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Brentford",
-        "Newcastle",
-        "four",
-        "crush",
-        "costly",
-        "Kelleher"
-      ],
-      "summary": "The rule is simple: if Brentford get to half-time with 11 men, they do not lose. But they did not, with Caoimhín Kelleher sent off after 31 minutes, and so they did. Newcastle inflicted on Keith Andrews’s side their third defeat of the season and, by doing so, pulled level on points with them. They ",
-      "summary_cn": ""
-    },
-    {
-      "title": "Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-12-19T14:50:40+00:00",
-      "score": 25.0,
-      "keywords": [
-        "West Ham",
-        "Championship",
-        "roundup",
-        "Ajala",
-        "banishes",
-        "West"
-      ],
-      "summary": "Birmingham suffer only second home defeat of season Strugglers Watford cling on for first win since 3 November West Ham put their recent away-day blues behind them to beat Birmingham 2-0 at St Andrew’s. Konstantinos Mavropanos’s eighth league goal of the season and a first from full debutant Josh Aj",
-      "summary_cn": ""
-    },
-    {
-      "title": "Lewis Coyle left with blood streaming down his face after whack from Enzo Fernandez’s arm in Man City vs Hull",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/41448949/lewis-coyle-blood-face-enzo-fernandez-man-city-hull/",
+      "url": "https://www.thesun.co.uk/sport/41456442/dominik-szoboszlai-wife-takes-legal-action-against-broadcaster/",
       "source": "The Sun",
       "tier": 2,
-      "published": "2026-12-19T15:31:31+00:00",
+      "published": "2026-12-19T18:54:27+00:00",
       "score": 25.0,
       "keywords": [
-        "Manchester City",
-        "Man City",
-        "Lewis",
-        "Coyle",
-        "left",
-        "blood"
+        "Liverpool",
+        "Premier",
+        "League",
+        "star",
+        "takes",
+        "legal"
       ],
-      "summary": "HULL CITY star Lewis Coyle was left with blood streaming down his face after taking a blow from Enzo Fernandez. The Tigers defender looked worse for wear after being caught by the Manchester City midfielder's arm in the first half of their clash at the Etihad. The Hull captain was immediately tended",
+      "summary": "LIVERPOOL star Dominik Szoboszlai's wife has vowed to take legal action against a Hungarian television broadcaster. Borka Buzsik, 26, married the Reds midfielder last year and the couple have a one-year-old daughter together. Hungarian television channel TV2 aired a segment on its programme Aktiv on",
       "summary_cn": ""
     },
     {
-      "title": "Wissa’s wild celebration against old club Brentford backfires as he’s booked & now SUSPENDED after being booed by fans",
+      "title": "Maresca admits he was 'shaking' after Donnarumma error vs Hull",
       "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/41446738/yoane-wissa-brentford-celebration-yellow-card-suspension/",
+      "url": "https://www.skysports.com/football/news/12040/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-12-19T18:34:00+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Maresca",
+        "admits",
+        "shaking",
+        "Donnarumma",
+        "error",
+        "Hull"
+      ],
+      "summary": "Enzo Maresca admits he was \"shaking\" after Gianluigi Donnarumma's late error gifted Hull City a goal to tee up a nervy finish in the narrow 2-1 win at the Etihad Stadium.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Watch Sportscene highlights",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00361v1?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-19T20:14:54+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Watch",
+        "Sportscene",
+        "highlights"
+      ],
+      "summary": "Extended highlights from the afternoon's fixtures in the Scottish Premiership.",
+      "summary_cn": ""
+    },
+    {
+      "title": "‘Absolutely awful’ – Fans react to stomach-churning knee injury as AC Milan star left writhing on floor punching turf",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41456648/mario-gila-horror-knee-injury-ac-milan-como-seriea/",
       "source": "The Sun",
       "tier": 2,
-      "published": "2026-12-19T14:32:42+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Brentford",
-        "Newcastle",
-        "Wissa",
-        "wild",
-        "celebration",
-        "against"
-      ],
-      "summary": "NEWCASTLE star Yoane Wissa wildly celebrated a goal against his former club Brentford by ripping his shirt off... only to be denied by VAR. And to deepen the forward's embarrassment, he was booked as a result which means he is suspended for the Magpies' next match. Wissa, 30, returned to the Gtech C",
-      "summary_cn": ""
-    },
-    {
-      "title": "Pochettino puts relegation-battlers through DOUBLE training sessions but insists flops not on Christmas naughty list",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/41445508/mauricio-pochettino-man-utd-relegation-arsenal/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-12-19T14:13:47+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Manchester United",
-        "Pochettino",
-        "puts",
-        "relegation",
-        "battlers",
-        "through"
-      ],
-      "summary": "MAURICIO POCHETTINO held double training sessions this week - but insisted his players were not on the Christmas naughty list. Morning and afternoon workouts aimed to help Manchester United’s relegation fight rather than punish the players for their mistakes. United’s early cup exit meant it was the",
-      "summary_cn": ""
-    },
-    {
-      "title": "Watford hold off Bolton to claim a vital win",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/watford-vs-bolton-wanderers/report/560759",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-12-19T14:00:00+00:00",
+      "published": "2026-12-19T19:03:51+00:00",
       "score": 20.0,
       "keywords": [
-        "Watford",
-        "hold",
-        "Bolton",
-        "claim",
-        "vital"
+        "Absolutely",
+        "awful",
+        "Fans",
+        "react",
+        "stomach",
+        "churning"
       ],
-      "summary": "Edward Iordanescu secured his first three points as Watford head coach with a thrilling 3-2 win as 10-man Bolton's fightback came up short at Vicarage Road.",
-      "summary_cn": ""
-    },
-    {
-      "title": "Preston hit back to hold Swansea",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/swansea-city-vs-preston-north-end/report/560758",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-12-19T14:00:00+00:00",
-      "score": 20.0,
-      "keywords": [
-        "Preston",
-        "back",
-        "hold",
-        "Swansea"
-      ],
-      "summary": "Alfie Devine's sharply-taken goal earned Preston a valuable point as the Sky Bet Championship's bottom club denied new Swansea boss Freyr Alexandersson his first home win.",
-      "summary_cn": ""
-    },
-    {
-      "title": "Cardiff thump four past struggling rivals Bristol City",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/bristol-city-vs-cardiff-city/report/560751",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-12-19T14:00:00+00:00",
-      "score": 20.0,
-      "keywords": [
-        "Cardiff",
-        "thump",
-        "four",
-        "past",
-        "struggling",
-        "rivals"
-      ],
-      "summary": "Second-half goals from Jack Moylan, David Turnbull and Yousef Salech saw Cardiff romp to a 4-1 Severnside derby win over Championship strugglers Bristol City at Ashton Gate.",
+      "summary": "AC MILAN star Mario Gila suffered a horrendous knee injury against Como that left him writhing in pain on the turf. The Spaniard, 26, was badly hurt after being tackled by Como midfielder Maxence Caqueret. Gila was taken out by Caqueret and sent tumbling to the deck in the 24th minute. The defender ",
       "summary_cn": ""
     }
   ]
