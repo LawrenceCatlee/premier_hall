@@ -1,6 +1,146 @@
 {
   "items": [
     {
+      "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2026-12-23T19:54:29+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Arsenal",
+        "Arteta",
+        "Bukayo Saka",
+        "Premier",
+        "League",
+        "news"
+      ],
+      "summary": "The Arsenal manager wants to ‘minimise every risk’ with Bukayo Saka’s return, which he feels can be ‘decisive’ Continue reading...",
+      "summary_cn": "",
+      "fetched_at": "2026-12-23T21:12:35.060689+00:00"
+    },
+    {
+      "title": "Bukayo Saka on brink of Arsenal return as Mikel Arteta backs ace to give Gunners major ‘aura’ in raggedy title defence",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41495951/bukayo-saka-arsenal-return-mikel-arteta-title-boost/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-23T21:02:08+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Arsenal",
+        "Arteta",
+        "Mikel",
+        "Mikel Arteta",
+        "Bukayo Saka",
+        "Bukayo"
+      ],
+      "summary": "MIKEL ARTETA is relishing the return of Bukayo Saka - and the “aura” he brings to Arsenal. The England star is ready to take the “last step” in his recovery after two months out with a thigh injury. Saka, 25, hopes to be back in full training this week and is pushing to return for...",
+      "summary_cn": "",
+      "fetched_at": "2026-12-23T21:12:35.060689+00:00"
+    },
+    {
+      "title": "How Man Utd’s false ‘9-9-9’ tactic can exploit Nottingham Forest with Bruno Fernandes and Marcus Rashford in key roles",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41494700/man-utd-nottingham-forest-tactics-exposed/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-23T20:05:02+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Arsenal",
+        "Crystal Palace",
+        "Manchester United",
+        "Nottingham Forest",
+        "Man Utd",
+        "Forest"
+      ],
+      "summary": "MANCHESTER UNITED will be hoping to climb off the bottom of the Premier League table against Nottingham Forest. The Red Devils will spend Christmas Day at the foot of the table following back-to-back defeats to Crystal Palace and Arsenal. United have won just two Prem games all season with only one ",
+      "summary_cn": "",
+      "fetched_at": "2026-12-23T21:12:35.060689+00:00"
+    },
+    {
+      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-23T19:20:34+00:00",
+      "score": 26.0,
+      "keywords": [
+        "Ronaldo",
+        "Cristiano Ronaldo",
+        "scores",
+        "goal",
+        "Nassr",
+        "Super"
+      ],
+      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-23T21:12:35.060689+00:00"
+    },
+    {
+      "title": "Russell Hoult dead at 54: Former Premier League goalkeeper dies after cancer battle as tributes paid",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41495843/russell-hoult-dead-west-brom-tribute/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-23T20:24:54+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Leicester",
+        "Russell",
+        "Hoult",
+        "dead",
+        "Former",
+        "Premier"
+      ],
+      "summary": "WEST BROM have led tributes to former goalkeeper Russell Hoult. Hoult died aged 54 following a lengthy battle with cancer. He was diagnosed with terminal illnesses primary sclerosing cholangitis, in 2023, and stage four bile duct cancer the following year. Hoult, originally from Leicester, had been ",
+      "summary_cn": "",
+      "fetched_at": "2026-12-23T21:12:35.060689+00:00"
+    },
+    {
+      "title": "Chelsea on verge of refinancing £1.5BILLION debts in 10-year repayment deal just three months after Todd Boehly exit",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41495353/chelsea-refinance-debt-10-year-deal-todd-boehly-exit/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-23T19:56:33+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Chelsea",
+        "verge",
+        "refinancing",
+        "debts",
+        "year",
+        "repayment"
+      ],
+      "summary": "CHELSEA’S owners are close to agreeing a deal to refinance their £1.5billion debts. Apollo Global Management are set to take over the massive loans and accrued interest run up by the BlueCo consortium since their takeover in May 2022, according to Bloomberg. If terms are agreed for a 10-year repayme",
+      "summary_cn": "",
+      "fetched_at": "2026-12-23T21:12:35.060689+00:00"
+    },
+    {
+      "title": "Struggling EFL club sign Arsenal legend’s son, 22, in surprise free transfer just months after major takeover",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41494998/efl-northampton-town-sign-arsenal-edu-gaspar-son/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-23T19:34:04+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Arsenal",
+        "Struggling",
+        "club",
+        "sign",
+        "legend",
+        "surprise"
+      ],
+      "summary": "NORTHAMPTON TOWN have signed the son of ex-Arsenal star Edu Gaspar on a deal that runs until the end of the season. Luigi Gaspar, 23, has been training with Northampton - who currently sit 20th in the League Two table - for the last four weeks and will remain at the club for the next...",
+      "summary_cn": "",
+      "fetched_at": "2026-12-23T21:12:35.060689+00:00"
+    },
+    {
       "title": "Was Aaron Rodgers right? 'He has laid ticking bomb'",
       "title_cn": "",
       "url": "https://www.skysports.com/nfl/news/12040/13627083/aaron-rodgers-claims-coming-true-after-laying-ticking-bomb-at-pittsburgh-steelers-says-sky-sports-nfl-analysts",
@@ -39608,146 +39748,6 @@
         "Johnstone"
       ],
       "summary": "Watch highlights from the Scottish Premiership match between Rangers and St Johnstone.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-24T20:35:40.636439+00:00"
-    },
-    {
-      "title": "Should Palmer have seen straight red for barge on Mateus Fernandes?",
-      "title_cn": "",
-      "url": "https://www.skysports.com/watch/video/13603322/booked-m-fernandes-72-chelsea-0-0-tottenham-hotspur",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-24T19:06:00+00:00",
-      "score": 26.0,
-      "keywords": [
-        "Fernandes",
-        "Palmer",
-        "seen",
-        "straight",
-        "barge",
-        "Mateus"
-      ],
-      "summary": "Should Cole Palmer have seen a straight red for shoving Mateus Fernandes?",
-      "summary_cn": "",
-      "fetched_at": "2026-10-24T20:35:40.636439+00:00"
-    },
-    {
-      "title": "Strikers finding form as Rangers bounce back",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6g7xy80e7m7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-24T19:54:48+00:00",
-      "score": 26.0,
-      "keywords": [
-        "stone",
-        "Strikers",
-        "finding",
-        "form",
-        "Rangers",
-        "bounce"
-      ],
-      "summary": "Derek McInnes demanded a response from his Rangers team after the disappointment of two dropped points at Dundee - and they delivered in emphatic style against St Johnstone.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-24T20:35:40.636439+00:00"
-    },
-    {
-      "title": "Barnet condemn racial abuse of Noel-Williams",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqm2dx312d98o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-24T18:58:25+00:00",
-      "score": 26.0,
-      "keywords": [
-        "Williams",
-        "Barnet",
-        "condemn",
-        "racial",
-        "abuse",
-        "Noel"
-      ],
-      "summary": "Barnet condemn racial abuse targeted at Isiah Noel-Williams after the midfielder was sent off in their 1-1 draw with Oldham.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-24T20:35:40.636439+00:00"
-    },
-    {
-      "title": "Why Stanley Matthews’ Ballon d’Or triumph echoes down the years for Harry Kane | Jonathan Wilson",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/2026/oct/24/why-stanley-matthews-ballon-dor-triumph-echoes-for-harry-kane",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-10-24T19:00:41+00:00",
-      "score": 26.0,
-      "keywords": [
-        "Wilson",
-        "Harry Kane",
-        "Stanley",
-        "Matthews",
-        "Ballon",
-        "triumph"
-      ],
-      "summary": "In 1956, the Blackpool great was recognised for his force of individual will, the very thing that makes the Bayern and England striker the standout candiate Systems football began in 1963 – on the hallowed turf of Wembley – with the impact of a cynical foul by Gino Pivatelli. At that moment in the E",
-      "summary_cn": "",
-      "fetched_at": "2026-10-24T20:35:40.636439+00:00"
-    },
-    {
-      "title": "MOTD host Kelly Cates spotted being picked up from co-host Mark Chapman’s home after post-show sleepover",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40798432/kelly-cates-spotted-leaving-mark-chapman-home/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-24T20:30:36+00:00",
-      "score": 26.0,
-      "keywords": [
-        "Kelly",
-        "MOTD",
-        "host",
-        "Cates",
-        "spotted",
-        "being"
-      ],
-      "summary": "MATCH of the Day host Kelly Cates leaves co-star Mark Chapman’s home after a post-show sleepover. The BBC presenter, 51, was seen being picked up from Chappers’ Manchester home last Sunday — a day after they headed into work together at MediaCity, Salford. An onlooker said: “Kelly was spotted nippin",
-      "summary_cn": "",
-      "fetched_at": "2026-10-24T20:35:40.636439+00:00"
-    },
-    {
-      "title": "'NIGHTMARE!' - Penders punches ball into own net!",
-      "title_cn": "",
-      "url": "https://www.skysports.com/watch/video/13603327/goal-m-penders-og-chelsea-0-1-tottenham-hotspur",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-24T19:13:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Chelsea",
-        "Spurs",
-        "NIGHTMARE",
-        "Penders",
-        "punches",
-        "ball"
-      ],
-      "summary": "Mike Penders punches the ball into his own net to give Spurs the lead against Chelsea.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-24T20:35:40.636439+00:00"
-    },
-    {
-      "title": "Tel's sensational solo goal seals Spurs' win",
-      "title_cn": "",
-      "url": "https://www.skysports.com/watch/video/13603333/goal-m-tel-87-chelsea-0-2-tottenham-hotspur",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-24T19:22:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Chelsea",
-        "Spurs",
-        "sensational",
-        "solo",
-        "goal",
-        "seals"
-      ],
-      "summary": "Mathys Tel scores SENSATIONAL solo goal to double Spurs' lead against Chelsea.",
       "summary_cn": "",
       "fetched_at": "2026-10-24T20:35:40.636439+00:00"
     }
