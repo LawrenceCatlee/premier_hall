@@ -1,137 +1,23 @@
 {
-  "updated_at": "2026-12-23T21:12:35.098886+00:00",
+  "updated_at": "2026-12-24T02:21:50.265614+00:00",
   "items": [
     {
-      "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
+      "title": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
       "title_cn": "",
-      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+      "url": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty",
       "source": "The Guardian",
       "tier": 2,
-      "published": "2026-12-23T19:54:29+00:00",
+      "published": "2026-12-24T01:41:10+00:00",
       "score": 31.0,
       "keywords": [
-        "Arsenal",
-        "Arteta",
-        "Bukayo Saka",
-        "Premier",
-        "League",
-        "news"
-      ],
-      "summary": "The Arsenal manager wants to ‘minimise every risk’ with Bukayo Saka’s return, which he feels can be ‘decisive’ Continue reading...",
-      "summary_cn": ""
-    },
-    {
-      "title": "Bukayo Saka on brink of Arsenal return as Mikel Arteta backs ace to give Gunners major ‘aura’ in raggedy title defence",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/41495951/bukayo-saka-arsenal-return-mikel-arteta-title-boost/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-12-23T21:02:08+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Arsenal",
-        "Arteta",
-        "Mikel",
-        "Mikel Arteta",
-        "Bukayo Saka",
-        "Bukayo"
-      ],
-      "summary": "MIKEL ARTETA is relishing the return of Bukayo Saka - and the “aura” he brings to Arsenal. The England star is ready to take the “last step” in his recovery after two months out with a thigh injury. Saka, 25, hopes to be back in full training this week and is pushing to return for...",
-      "summary_cn": ""
-    },
-    {
-      "title": "How Man Utd’s false ‘9-9-9’ tactic can exploit Nottingham Forest with Bruno Fernandes and Marcus Rashford in key roles",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/41494700/man-utd-nottingham-forest-tactics-exposed/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-12-23T20:05:02+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Arsenal",
-        "Crystal Palace",
-        "Manchester United",
-        "Nottingham Forest",
-        "Man Utd",
-        "Forest"
-      ],
-      "summary": "MANCHESTER UNITED will be hoping to climb off the bottom of the Premier League table against Nottingham Forest. The Red Devils will spend Christmas Day at the foot of the table following back-to-back defeats to Crystal Palace and Arsenal. United have won just two Prem games all season with only one ",
-      "summary_cn": ""
-    },
-    {
-      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-12-23T19:20:34+00:00",
-      "score": 26.0,
-      "keywords": [
+        "Tottenham",
         "Ronaldo",
-        "Cristiano Ronaldo",
-        "scores",
-        "goal",
-        "Nassr",
-        "Super"
+        "Ange",
+        "Postecoglou",
+        "wins",
+        "trophy"
       ],
-      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
-      "summary_cn": ""
-    },
-    {
-      "title": "Russell Hoult dead at 54: Former Premier League goalkeeper dies after cancer battle as tributes paid",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/41495843/russell-hoult-dead-west-brom-tribute/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-12-23T20:24:54+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Leicester",
-        "Russell",
-        "Hoult",
-        "dead",
-        "Former",
-        "Premier"
-      ],
-      "summary": "WEST BROM have led tributes to former goalkeeper Russell Hoult. Hoult died aged 54 following a lengthy battle with cancer. He was diagnosed with terminal illnesses primary sclerosing cholangitis, in 2023, and stage four bile duct cancer the following year. Hoult, originally from Leicester, had been ",
-      "summary_cn": ""
-    },
-    {
-      "title": "Chelsea on verge of refinancing £1.5BILLION debts in 10-year repayment deal just three months after Todd Boehly exit",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/41495353/chelsea-refinance-debt-10-year-deal-todd-boehly-exit/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-12-23T19:56:33+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Chelsea",
-        "verge",
-        "refinancing",
-        "debts",
-        "year",
-        "repayment"
-      ],
-      "summary": "CHELSEA’S owners are close to agreeing a deal to refinance their £1.5billion debts. Apollo Global Management are set to take over the massive loans and accrued interest run up by the BlueCo consortium since their takeover in May 2022, according to Bloomberg. If terms are agreed for a 10-year repayme",
-      "summary_cn": ""
-    },
-    {
-      "title": "Struggling EFL club sign Arsenal legend’s son, 22, in surprise free transfer just months after major takeover",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/41494998/efl-northampton-town-sign-arsenal-edu-gaspar-son/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-12-23T19:34:04+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Arsenal",
-        "Struggling",
-        "club",
-        "sign",
-        "legend",
-        "surprise"
-      ],
-      "summary": "NORTHAMPTON TOWN have signed the son of ex-Arsenal star Edu Gaspar on a deal that runs until the end of the season. Luigi Gaspar, 23, has been training with Northampton - who currently sit 20th in the League Two table - for the last four weeks and will remain at the club for the next...",
+      "summary": "Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait Former Socceroos and Tottenham manager wins 22nd career trophy Ange Postecoglou, who declared famously that he always wins a trophy in his second season at any football club, has surpassed himself by earning his first piece of Saudi",
       "summary_cn": ""
     }
   ]
