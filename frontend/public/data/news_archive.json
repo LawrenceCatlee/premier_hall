@@ -1,6 +1,305 @@
 {
   "items": [
     {
+      "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2026-12-27T18:30:00+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Manchester United",
+        "Nottingham Forest",
+        "Man Utd",
+        "Forest",
+        "Marcus Rashford",
+        "Rashford"
+      ],
+      "summary": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-27T18:24:04+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Manchester United",
+        "Nottingham Forest",
+        "Man Utd",
+        "Forest",
+        "Tielemans",
+        "Marcus Rashford"
+      ],
+      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2026-12-27T18:40:31+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Everton",
+        "Manchester United",
+        "Nottingham Forest",
+        "Forest",
+        "Tielemans",
+        "Marcus Rashford"
+      ],
+      "summary": "Marcus Rashford’s first goal for Manchester United for more than two years came on 51 minutes, sealed a third league victory of the season, and lifted Mauricio Pochettino’s team off the bottom. The last time the forward from Wythenshawe scored was in a 4-0 win against Everton here when Ruben Amorim ",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "Man Utd ratings: Dorgu stakes claim for problem position and Maguire a rock but Mbeumo is completely anonymous",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41527380/man-utd-ratings-forest-rashford/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-27T18:31:45+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Manchester United",
+        "Nottingham Forest",
+        "Man Utd",
+        "Forest",
+        "Marcus Rashford",
+        "Rashford"
+      ],
+      "summary": "MANCHESTER UNITED climbed out of the relegation zone with a 2-0 win over Nottingham Forest - keeping a clean sheet for the first time in the Premier League this season. Marcus Rashford's curled a screamer past Matz Selz for his first United goal since December 2024, four minutes after Youri Tieleman",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "Man Utd 2 Nottingham Forest 0: Red Devils OUT of relegation zone as Rashford scores stunning first club goal in 756 DAYS",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41528115/man-utd-nottingham-forest-match-report-tielemans-rashford/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-27T18:24:01+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Manchester United",
+        "Nottingham Forest",
+        "Man Utd",
+        "Forest",
+        "MARCUS RASHFORD",
+        "Rashford"
+      ],
+      "summary": "MARCUS RASHFORD helped Manchester United off the foot of the table with his first goal for the club in two years. The England forward is on Bayern Munich’s radar with the transfer window due to open later this week. But Rashford could yet become the unlikely saviour of the Red Devils' season as he h",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "Man Utd ‘consider transfer for ex-Newcastle ace Lloyd Kelly’ with Juventus willing to listen to offers for £25m defender",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41527679/man-utd-transfers-lloyd-kelly-juventus-bournemouth-newcastle/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-27T17:55:38+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Manchester United",
+        "Newcastle",
+        "Bournemouth",
+        "Man Utd",
+        "Kelly",
+        "consider"
+      ],
+      "summary": "MANCHESTER UNITED are considering a surprise bid for Juventus ace Lloyd Kelly ahead of the January transfer window, reports suggest. Kelly, 28, has been playing for Juve for almost two years after stints with Bournemouth and Newcastle, who loaned him out to the Italian giants in February 2025 before",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "Harry Maguire sparks mass brawl as Man Utd star clashes with Nottingham Forest rival in heated scenes",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41527931/harry-maguire-mass-brawl-man-utd-nottingham-forest/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-27T17:51:10+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Manchester United",
+        "Nottingham Forest",
+        "Man Utd",
+        "Forest",
+        "Tielemans",
+        "Harry Maguire"
+      ],
+      "summary": "MANCHESTER United's Harry Maguire sparked a massive brawl with Nottingham Forest stars in ugly scenes at Old Trafford. The Red Devils beat the Tricky Trees 2-0 following goals from Youri Tielemans and Marcus Rashford. Around the 50-minute mark, Ousmane Diomande saw Patrick Dorgu flying across and fl",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-27T18:07:23+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Chelsea",
+        "Lethal",
+        "Joao",
+        "Pedro",
+        "returns",
+        "style"
+      ],
+      "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "Pochettino 'so happy' with win over Forest",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-27T19:14:52+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Manchester United",
+        "Nottingham Forest",
+        "Forest",
+        "Pochettino",
+        "happy"
+      ],
+      "summary": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-27T19:13:56+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Manchester United",
+        "Nottingham Forest",
+        "Man Utd",
+        "Forest",
+        "good",
+        "enough"
+      ],
+      "summary": "Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during their 2-0 defeat against Manchester United at Old Trafford.",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "Crystal Palace v Arsenal: Premier League – live",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2026-12-27T19:30:03+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Arsenal",
+        "Crystal Palace",
+        "Crystal",
+        "Palace",
+        "Premier",
+        "League"
+      ],
+      "summary": "⚽️ Premier League updates from 7pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Scott The teams are out! After a brief pyro party at Selhurst, the players emerge from the tunnel. Palace in their retro Team of the Eighties white shirts with red-and-blue sash, Arsenal in first-choice red",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "Incredible free agent transfer XI including FOUR ex-Man Utd stars and Real Madrid legend available to join in January",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41527657/free-agent-transfer-xi-man-utd-real-madrid/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-27T19:09:07+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Man Utd",
+        "Incredible",
+        "free",
+        "agent",
+        "transfer",
+        "including"
+      ],
+      "summary": "THE transfer window is days away from opening and clubs will have the chance to boost their squads for the second half of the season. For players, it represents the chance to get on the move to get more game time or escape a club in poor form. Some players are still waiting to be...",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "Xabi Alonso urges Wesley Fofana to APOLOGISE to Chelsea boo boys after being told to ‘f*** off’ by own fans again",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41527886/xabi-alonso-wesley-fofana-apologise-chelsea-fans-coventry/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-27T19:05:03+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Chelsea",
+        "Nottingham Forest",
+        "Forest",
+        "Xabi",
+        "Alonso",
+        "urges"
+      ],
+      "summary": "XABI ALONSO has told Wesley Fofana to apologise to Chelsea fans after the Chelsea defender was again targeted by his own fans. Exactly a month after Fofana played his last Blues game, in which he was booed and taunted by his own supporters at Nottingham Forest, Alonso introduced the defender as a la",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "West Ham’s London Stadium Scrooges stooped to new low by banning Norwich fans’ Philippe Clement cancer tribute flags",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41527709/west-hams-scrooges-banning-norwich-fans-philippe-clement-flags/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-27T18:05:52+00:00",
+      "score": 25.0,
+      "keywords": [
+        "West Ham",
+        "West",
+        "London",
+        "Stadium",
+        "Scrooges",
+        "stooped"
+      ],
+      "summary": "WHERE the hell has common sense gone in modern football? On Boxing Day at the London Stadium, stewards stooped to a jaw-dropping new low by confiscating Belgian flags from travelling Norwich fans. Those supporters were not smuggling in flares, weapons or offensive banners. They were simply paying tr",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
+      "title": "Man Utd blow as Barcelona ‘ready to rival relegation battlers for Crystal Palace striker Jean-Phillipe Mateta’",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41527313/barcelona-man-utd-jean-philippe-mateta-transfer-news/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-27T17:35:04+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Crystal Palace",
+        "Man Utd",
+        "blow",
+        "Barcelona",
+        "ready",
+        "rival"
+      ],
+      "summary": "JEAN-PHILIPPE MATETA is proving to be a hot commodity as the January transfer window approaches with reported interest from Barcelona. The Crystal Palace striker, 29, could be the man to relieve Raphinha of some goalscoring pressure at the Camp Nou. Barcelona are said to be keeping a keen eye on var",
+      "summary_cn": "",
+      "fetched_at": "2026-12-27T19:34:20.996319+00:00"
+    },
+    {
       "title": "Coventry City v Chelsea: Premier League – live",
       "title_cn": "",
       "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
@@ -39466,303 +39765,6 @@
       "summary": "GALATASARAY'S Super Lig clash against fierce rivals Fenerbahce descended into chaos with a mass brawl. Staff members were forced onto the pitch as Fener players vented their fury after losing 2-1 in the Intercontinental Derby. Ballon d’Or 2026 LIVE RESULTS Footage of Gala captain Abdulkerim Bardakci",
       "summary_cn": "",
       "fetched_at": "2026-10-26T23:43:17.824208+00:00"
-    },
-    {
-      "title": "Harry Kane wears Rolex Daytona watch valued at almost £1MILLION as England captain suits up for Ballon d’Or",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40817153/harry-kane-wears-rolex-daytona-watch-valued-1-million/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-26T22:03:39+00:00",
-      "score": 26.0,
-      "keywords": [
-        "Harry Kane",
-        "Harry",
-        "Kane",
-        "wears",
-        "Rolex",
-        "Daytona"
-      ],
-      "summary": "HARRY KANE showed off a stunning Rolex Daytona watch valued at almost £1MILLION as he suited up for the Ballon d'Or ceremony in London. The England captain, 33, was among the biggest names attending Monday night's star-studded event at the London Palladium, where he took home the most prestigious in",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T23:43:17.824208+00:00"
-    },
-    {
-      "title": "Papers: Howe fee Man Utd would have to pay to Newcastle revealed",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/news/12040/13604196/manchester-united-eddie-howe-compensation-fee-to-newcastle-revealed-paper-talk",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-26T23:00:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Newcastle",
-        "Man Utd",
-        "Papers",
-        "Howe",
-        "revealed"
-      ],
-      "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T23:43:17.824208+00:00"
-    },
-    {
-      "title": "Arsenal stars back 4-year-old cancer patient’s £339k appeal for life-saving treatment",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40817902/arsenal-stars-back-cancer-patient-appeal/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-26T23:25:59+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Arsenal",
-        "stars",
-        "back",
-        "year",
-        "cancer",
-        "patient"
-      ],
-      "summary": "ARSENAL football aces have boosted a four-year-old cancer patient’s push to raise £339,000 for life-saving treatment. Gunners fan Zach Fleming was just two when diagnosed with rare stage 4 neuroblastoma. To boost his fundraising drive, the Premier League champions invited Zach to Saturday’s 2-0 win ",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T23:43:17.824208+00:00"
-    },
-    {
-      "title": "Hearts chairman calls for greater transparency on key decisions",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr15jxvll00yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-26T23:11:28+00:00",
-      "score": 20.0,
-      "keywords": [
-        "Hearts",
-        "chairman",
-        "calls",
-        "greater",
-        "transparency",
-        "decisions"
-      ],
-      "summary": "Reflecting on last season's final-day title disappointment, Hearts chairman Calum Paterson calls for \"greater transparency and consistency around key decisions in Scottish football\".",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T23:43:17.824208+00:00"
-    },
-    {
-      "title": "Who is Lamine Yamal’s girlfriend Ines Garcia, and who else has the Spain and Barcelona star dated?",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/39432509/lamine-yamal-girlfriend-ines-garcia-exes/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-26T22:45:33+00:00",
-      "score": 20.0,
-      "keywords": [
-        "Lamine",
-        "Yamal",
-        "girlfriend",
-        "Ines",
-        "Garcia",
-        "else"
-      ],
-      "summary": "LAMINE Yamal believes he deserves this year's Ballon d'Or after winning the Spanish title last season and this summer's World Cup. At just 19, he has already achieved more than most players manage in an entire career. Here we get to know his girlfriend Ines Garcia. With Bayern Munich and England leg",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T23:43:17.824208+00:00"
-    },
-    {
-      "title": "Kane prematurely announced as Ballon d'Or winner - but he wasn't only one",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmly0g2y7q2zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-26T18:10:26+00:00",
-      "score": 34.0,
-      "keywords": [
-        "Harry Kane",
-        "Kane",
-        "prematurely",
-        "announced",
-        "Ballon",
-        "winner"
-      ],
-      "summary": "Harry Kane's dream of winning the Ballon d'Or seemed as if it had come true on Monday when the organisers released an article claiming he had won the award.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T19:08:34.540821+00:00"
-    },
-    {
-      "title": "Harry Kane ‘wins’ Ballon d’Or as official site appears to accidentally LEAK England star announcement hours before event",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40815575/harry-kane-wins-ballon-dor-leaked-announcement/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-26T17:35:24+00:00",
-      "score": 34.0,
-      "keywords": [
-        "Harry Kane",
-        "Harry",
-        "Kane",
-        "wins",
-        "Ballon",
-        "official"
-      ],
-      "summary": "THE BALLON d'Or's official website has seemingly accidentally leaked the news that Harry Kane has WON the award. The Bayern Munich hitman, who scored 73 goals for club and country last season, is one of the red-hot favourites to scoop the most prestigious individual prize in world football. And acco",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T19:08:34.540821+00:00"
-    },
-    {
-      "title": "Arsenal star Martin Zubimendi set to wear protective mask after breaking nose during Everton clash",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40815517/martin-zubimendi-set-to-wear-protective-mask/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-26T18:36:28+00:00",
-      "score": 33.0,
-      "keywords": [
-        "Arsenal",
-        "Everton",
-        "star",
-        "Martin",
-        "Zubimendi",
-        "wear"
-      ],
-      "summary": "ARSENAL midfielder Martin Zubimendi faces having to wear a protective mask at Fleetwood Town after breaking his nose. The midfielder suffered the injury on Saturday after coming on as a second-half substitute in the Gunners’ 2-0 win over Everton. Zubimendi, 27, appeared to be caught in the face by T",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T19:08:34.540821+00:00"
-    },
-    {
-      "title": "Michael Carrick leaves Carrington with his son as crisis summit over his Man Utd future held and contenders emerge",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40815887/michael-carrick-leaves-carrington-reason-man-utd-boss-sack/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-26T18:18:22+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Manchester United",
-        "Man Utd",
-        "Michael Carrick",
-        "Carrick",
-        "Michael",
-        "leaves"
-      ],
-      "summary": "MICHAEL CARRICK spent just over three hours at Manchester United's training ground as club chiefs held separate crunch talks amid doubts over his future. Carrick left Carrington at 5pm after arriving just before United's Under-21s 2pm kick off against Hull City in a behind-closed-doors friendly. Uni",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T19:08:34.540821+00:00"
-    },
-    {
-      "title": "Kieron Dyer reveals X-rated blast that sparked infamous Lee Bowyer fight amid ‘tension’ with ex-Newcastle team-mate",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40814797/kieron-dyer-reveals-argument-that-sparked-bowyer-fight/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-26T17:20:40+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Aston Villa",
-        "Newcastle",
-        "Lee Bowyer",
-        "Bowyer",
-        "Kieron Dyer",
-        "Kieron"
-      ],
-      "summary": "KIERON DYER has revealed the X-rated insult that sparked his infamous on-pitch brawl with Newcastle team-mate Lee Bowyer. The former England midfielder had an extraordinary bust-up with Bowyer during the Magpies' 3-0 defeat to Aston Villa in April 2005. Both players were sent off in the game for tra",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T19:08:34.540821+00:00"
-    },
-    {
-      "title": "England-Republic of Ireland U15 World Cup game ends over alleged racism",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn8wzldd7q0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-26T18:17:25+00:00",
-      "score": 26.0,
-      "keywords": [
-        "Ireland",
-        "England",
-        "Republic",
-        "World",
-        "game",
-        "ends"
-      ],
-      "summary": "The Under-15 World Cup Group C match between England and Republic of Ireland is abandoned after England allege an opposition player made a racist comment.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T19:08:34.540821+00:00"
-    },
-    {
-      "title": "Donovan backed for big future on signing new Celtic deal",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm93zjlywe20o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-26T18:37:36+00:00",
-      "score": 26.0,
-      "keywords": [
-        "Neill",
-        "Donovan",
-        "backed",
-        "future",
-        "signing",
-        "Celtic"
-      ],
-      "summary": "Manager Martin O'Neill is sure Colby Donovan is destined for \"very big future\" as the Celtic full-back extends his contract until 2031.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T19:08:34.540821+00:00"
-    },
-    {
-      "title": "BBC Women's Football Weekly",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pjq3nz?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-26T17:18:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Arsenal",
-        "Women",
-        "Football",
-        "Weekly"
-      ],
-      "summary": "Arsenal have relieved the pressure with a north London derby win - can they kick on now?",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T19:08:34.540821+00:00"
-    },
-    {
-      "title": "Fearnley retires injured to give Fery victory at Vienna Open",
-      "title_cn": "",
-      "url": "https://www.skysports.com/tennis/news/12040/13604099/jacob-fearnley-retires-hurt-against-arthur-fery-at-vienna-open-as-harriet-dart-extends-winning-run",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-26T17:20:00+00:00",
-      "score": 20.0,
-      "keywords": [
-        "Fearnley",
-        "retires",
-        "injured",
-        "give",
-        "Fery",
-        "victory"
-      ],
-      "summary": "Jacob Fearnley retired with an injury after losing 5-1 in the first set against Arthur Fery to give his fellow countryman a place in the second round at the Vienna Open.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T19:08:34.540821+00:00"
-    },
-    {
-      "title": "Carney: 'England have it all to do to avoid Rugby League World Cup exit'",
-      "title_cn": "",
-      "url": "https://www.skysports.com/rugby-league/news/12040/13604136/rugby-league-world-cup-brian-carney-warns-england-have-it-all-to-do-to-avoid-group-stage-exit",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-26T18:47:00+00:00",
-      "score": 20.0,
-      "keywords": [
-        "Carney",
-        "England",
-        "avoid",
-        "Rugby",
-        "League",
-        "World"
-      ],
-      "summary": "Brian Carney says England &#8216;have it all to do&#8217; to reach Rugby League World Cup semi-finals and avoid historic group-stage exit.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-26T19:08:34.540821+00:00"
     }
   ]
 }
