@@ -1,61 +1,98 @@
 {
-  "updated_at": "2026-12-29T00:55:54.819354+00:00",
+  "updated_at": "2026-12-29T08:01:50.010963+00:00",
   "items": [
     {
-      "title": "O'Sullivan beaten in thrilling British Seniors Open final",
+      "title": "World Cup star, 29, heartbroken as model wife tragically dies just days after pair posed happily at Christmas",
       "title_cn": "",
-      "url": "https://www.skysports.com/snooker/news/12040/13628201/ronnie-osullivan-beaten-by-joe-perry-in-thrilling-british-seniors-open-snooker-final",
+      "url": "https://www.thesun.co.uk/sport/41537192/world-cup-star-heartbroken-wife-dies/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2026-12-29T07:54:40+00:00",
+      "score": 28.0,
+      "keywords": [
+        "World",
+        "star",
+        "heartbroken",
+        "model",
+        "wife",
+        "tragically"
+      ],
+      "summary": "MEXICO striker Julian Quinones is mourning the death of his model and influencer wife Ana Gabriela Amato. The Colombian-born footballer’s Saudi Arabian club Al Qadsiah announced her passing late yesterday in a statement, saying it was “standing with Julian and his loved ones” but offering no informa",
+      "summary_cn": ""
+    },
+    {
+      "title": "Van Veen 'just didn't perform' in shock defeat to resilient Gurney",
+      "title_cn": "",
+      "url": "https://www.skysports.com/darts/news/12040/13628096/world-darts-championship-mark-webster-says-gian-van-veen-just-didnt-perform-in-surprise-defeat-to-daryl-gurney",
       "source": "Sky Sports",
       "tier": 2,
-      "published": "2026-12-28T23:20:00+00:00",
+      "published": "2026-12-29T07:00:00+00:00",
       "score": 26.0,
       "keywords": [
-        "Sullivan",
-        "Perry",
-        "beaten",
-        "thrilling",
-        "British",
-        "Seniors"
+        "given",
+        "Veen",
+        "didn",
+        "perform",
+        "shock",
+        "defeat"
       ],
-      "summary": "Ronnie O'Sullivan suffered a nail-biting 7-5 defeat to Joe Perry in the final of the British Seniors Open on Monday.",
+      "summary": "Mark Webster says Gian van Veen \"didn't perform\" and credit must be given to Daryl Gurney after his remarkable comeback in the third round of the World Championship.",
       "summary_cn": ""
     },
     {
-      "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+      "title": "How to watch every midweek PL game on Sky Sports this week",
       "title_cn": "",
-      "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-      "source": "The Guardian",
+      "url": "https://www.skysports.com/football/news/12040/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+      "source": "Sky Sports",
       "tier": 2,
-      "published": "2026-12-28T23:18:38+00:00",
+      "published": "2026-12-29T07:00:00+00:00",
       "score": 25.0,
       "keywords": [
-        "Fulham",
-        "Wolves",
-        "Forest",
-        "Pereira",
-        "replacement",
-        "under"
+        "watch",
+        "every",
+        "midweek",
+        "game",
+        "Sports",
+        "week"
       ],
-      "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job ",
+      "summary": "The festive football continues with a full midweek round of Premier League fixtures on December 29 and 30 &#8211; and you can watch every match on Sky Sports.",
       "summary_cn": ""
     },
     {
-      "title": "Transfer rumors, news: Tottenham to sign Liverpool's Gakpo?",
+      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
       "title_cn": "",
-      "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
-      "source": "ESPN FC",
-      "tier": 1,
-      "published": "2026-12-28T23:11:13+00:00",
-      "score": 15.0,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-29T06:53:11+00:00",
+      "score": 25.0,
       "keywords": [
-        "Liverpool",
-        "Tottenham",
-        "Transfer",
-        "rumors",
-        "news",
-        "sign"
+        "Arsenal",
+        "Youth",
+        "exits",
+        "left",
+        "side",
+        "issue"
       ],
-      "summary": "Tottenham Hotspur are reportedly looking to sign Cody Gakpo from Liverpool. Transfer Talk has the latest.",
+      "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+      "summary_cn": ""
+    },
+    {
+      "title": "The amateur goalkeepers with millions of online fans",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2026-12-29T07:32:00+00:00",
+      "score": 20.0,
+      "keywords": [
+        "amateur",
+        "goalkeepers",
+        "millions",
+        "online",
+        "fans"
+      ],
+      "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
       "summary_cn": ""
     }
   ]
