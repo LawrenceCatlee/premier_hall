@@ -1,6 +1,606 @@
 {
   "items": [
     {
+      "title": "Liverpool come from behind to beat Coventry in stoppage time",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/liverpool-vs-coventry-city/report/559630",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:00:00+00:00",
+      "score": 33.0,
+      "keywords": [
+        "Liverpool",
+        "come",
+        "behind",
+        "beat",
+        "Coventry",
+        "stoppage"
+      ],
+      "summary": "Liverpool completed a stunning second-half turnaround to beat Coventry City 2-1 at Anfield after falling behind to a goalkeeping howler from Alisson.",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Odegaard leads Arsenal to win over Ipswich as Benitez watches on",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/arsenal-vs-ipswich-town/report/559624",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:00:00+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Arsenal",
+        "Ipswich",
+        "Rafael",
+        "Odegaard",
+        "leads",
+        "Benitez"
+      ],
+      "summary": "Arsenal moved seven points clear at the top of the Premier League as Martin Odegaard's second-half double secured a 2-0 win over Ipswich in front of their incoming manager Rafael Benitez.",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Forest heap misery on Fulham despite Delap red card",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/nottingham-forest-vs-fulham/report/559632",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:00:00+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Fulham",
+        "Nottingham Forest",
+        "Forest",
+        "Williams",
+        "Delap",
+        "heap"
+      ],
+      "summary": "Nottingham Forest beat Fulham 1-0 through Neco Williams&#8217; goal and even Liam Delap&#8217;s red card offered no reprieve for the beleaguered Alvaro Arbeloa.",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "An out-of-the-blue appointment - will Benitez save Ipswich?",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqwyyjl0ll10o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2027-01-02T17:57:36+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Chelsea",
+        "Everton",
+        "Ipswich",
+        "Liverpool",
+        "Newcastle",
+        "Rafael"
+      ],
+      "summary": "Rafael Benitez was a shock appointment to fill Ipswich's vacant managerial role on Saturday - what challenge does the former Liverpool, Newcastle, Chelsea and Everton boss face?",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Bournemouth v Aston Villa: Premier League – live",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/bournemouth-v-aston-villa-premier-league-live",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T17:59:37+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Aston Villa",
+        "Bournemouth",
+        "Young",
+        "Aston",
+        "Villa",
+        "Premier"
+      ],
+      "summary": "Premier League news from the 5.30pm GMT kick-off Live scores | Table | Follow us on Instagram | Mail Alex Marco Rose is asked about Eli Junior Kroupi’s absence on Sky. “I think it’s everywhere and always about the club and the team – and everyone has to understand it. Young players need sometimes a ",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Ødegaard double extends Arsenal lead with win over Ipswich as Benítez watches on",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2027/jan/02/arsenal-ipswich-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T17:06:46+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Arsenal",
+        "Brighton",
+        "Ipswich",
+        "Arteta",
+        "Mikel Arteta",
+        "Mikel"
+      ],
+      "summary": "Arsenal 2-0 Ipswich (Ødegaard 54 83) Midfielder’s second goal was direct from a corner Arsenal might be seven points clear of Brighton at the top of the Premier League but not everything is rosy in Mikel Arteta’s garden. After being booed off at half-time following a lacklustre first-half performanc",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Alexis Mac Allister snatches late comeback win for Liverpool against spirited Coventry",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2027/jan/02/liverpool-coventry-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T17:10:05+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Liverpool",
+        "Frank Lampard",
+        "Lampard",
+        "Alexis",
+        "Allister",
+        "snatches"
+      ],
+      "summary": "Liverpool 2-1 Coventry Trey Nyoni levels before hosts’ stoppage-time winner Frank Lampard did his best to remain upbeat after an encouraging Coventry display, but there was no disguising his despair in the face of a gut-wrenching late defeat. Another telling contribution from Trey Nyoni, plus a 91st",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Disasi’s last-gasp equaliser saves Crystal Palace in dramatic 4-4 draw at Brentford",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2027/jan/02/brentford-crystal-palace-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T17:11:19+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Brentford",
+        "Crystal Palace",
+        "matic",
+        "Disasi",
+        "last",
+        "gasp"
+      ],
+      "summary": "Defender scored deep into stoppage time to salvage a dramatic point having trailed 4-2 in the 87th minute New year, old haunts for Thomas Frank. Familiar failings, though just when the game was getting away from Crystal Palace, Axel Disasi, in the 99th minute scored an equaliser, redemption for a de",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Nottingham Forest hold on despite Delap red to pile pressure on Fulham’s Arbeloa",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2027/jan/02/nottingham-forest-fulham-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T17:29:53+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Fulham",
+        "Nottingham Forest",
+        "Forest",
+        "Robinson",
+        "Williams",
+        "Delap"
+      ],
+      "summary": "Nottingham Forest 1-0 Fulham (Williams 73) Delap sent off for two bookings just after goal Neco Williams’ second-half winner clinched Nottingham Forest’s home win against Fulham and cranked up the pressure on Álvaro Arbeloa. Williams pounced on a mistake by Antonee Robinson to lash home the only goa",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Arsenal player ratings: Martin Odegaard and Max Dowman shine but Mikel Merino unconvincing in deep role vs Ipswich",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41599269/arsenal-ratings-odegaard-dowman-merino/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T17:57:11+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Arsenal",
+        "Ipswich",
+        "Mikel",
+        "player",
+        "ratings",
+        "Martin"
+      ],
+      "summary": "ARSENAL continued their defence of the Premier League title with a routine win over Ipswich Town. The Gunners had Martin Odegaard to thank for the win as the captain popped up with a second half brace to down the Tractor Boys. The midfielder was helped by Max Dowman who picked up an assist on the...",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Brentford 4 Crystal Palace 4: Disasi nets equaliser in NINTH minute of injury time as Frank snatches point at old side",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41597449/thomas-frank-brentford-vs-crystal-palace-draw-4-4/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T17:07:24+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Brentford",
+        "Crystal Palace",
+        "given",
+        "Crystal",
+        "Palace",
+        "Disasi"
+      ],
+      "summary": "THOMAS FRANK was given a hero’s welcome by Brentford but was made to wait for the best gift of all with a priceless point. Having been told they were not fit to wear the shirt by visiting Crystal Palace fans as this crazy game looked like petering out into a miserable defeat, Frank’s team left...",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Liverpool 2 Coventry 1: Alexis MacAllister nets dramatic late winner to send Reds third in relegation blow for Lampard",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41597758/liverpool-beat-coventry-alexis-mac-allister-nyoni-torp/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:53:39+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Liverpool",
+        "Frank Lampard",
+        "matic",
+        "Lampard",
+        "Coventry",
+        "Alexis"
+      ],
+      "summary": "ALEXIS MAC ALLISTER headed home the late, late winner that eased Alisson’s agony and broke Sky Blue hearts. Frank Lampard will have believed a minute into injury time that he and his players would head home with a much-deserved point after Victor Torp grabbed the opener following a howler from Liver",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Man Utd lose THREE defenders as Pochettino makes urgent transfer demand after Brighton defeat",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41596393/mauricio-pochettino-demands-signings-after-united-defensive-crisis/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:48:47+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Brighton",
+        "Manchester United",
+        "Man Utd",
+        "Luke Shaw",
+        "lose",
+        "defenders"
+      ],
+      "summary": "MANCHESTER UNITED lost three defenders within 24 hours of their 4-2 hammering by Brighton as Mauricio Pochettino demanded reinforcements in the current transfer window. Lisandro Martinez returned from a six-match absence at Brighton after Luke Shaw and Ayden Heaven were taken ill while Matthijs de L",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Nottingham Forest 1 Fulham 0: Delap SENT OFF for moment of madness after pulling Bassey’s hair after Williams goal",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41598237/nottingham-forest-liam-delap-calvin-bassey-red-card-fulham/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:41:17+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Fulham",
+        "Nottingham Forest",
+        "Forest",
+        "Williams",
+        "Delap",
+        "Nottingham"
+      ],
+      "summary": "LIAM DELAP was sent off after pulling Calvin Bassey's hair in a moment of madness. The Nottingham Forest striker was shown a second yellow card of the match after the tussle with the Fulham defender. The East Midlands side had taken the lead against the visitors in the 73rd minute, just one minute b",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Liverpool youngster Kieran Morrison, 20, discharged from hospital after tests due to heart palpitations",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41596240/liverpool-kieran-morrison-discharged-hospital-heart-palpitations/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:21:16+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Liverpool",
+        "Morrison",
+        "young",
+        "youngster",
+        "Kieran",
+        "discharged"
+      ],
+      "summary": "LIVERPOOL youngster Kieran Morrison has been discharged from hospital after suffering heart palpitations. The 20-year-old winger - who is currently on loan at Sheffield Wednesday - gave fans a huge scare after he went down holding his chest against Huddersfield on New Year's Day. He was substituted ",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Harrison Neal issues 606-word statement after Cheltenham move & apologises for ‘stupid error’ that led to Fleetwood axe",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41597238/harrison-neal-fleetwood-cheltenham-transfer-statement/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:52:14+00:00",
+      "score": 28.0,
+      "keywords": [
+        "Harrison",
+        "Neal",
+        "issues",
+        "word",
+        "statement",
+        "Cheltenham"
+      ],
+      "summary": "HARRISON NEAL has issued a statement after fan backlash due to his move to Cheltenham. The controversial midfielder became a free agent after his contract at Fleetwood Town was terminated due to gross misconduct. The decision was announced on New Year's Eve, but Neal had a new club in the Robins on ",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Liverpool complete late comeback to secure victory over Coventry",
+      "title_cn": "",
+      "url": "https://www.skysports.com/watch/video/13629453/liverpool-2-1-coventry-city-premier-league-highlights",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:24:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Liverpool",
+        "complete",
+        "late",
+        "comeback",
+        "secure",
+        "victory"
+      ],
+      "summary": "Highlights from the Premier League match between Liverpool and Coventry.",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Odegaard scores brace to beat Ipswich and put Arsenal seven clear",
+      "title_cn": "",
+      "url": "https://www.skysports.com/watch/video/13629444/arsenal-2-0-ipswich-town-premier-league-highlights",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:19:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Arsenal",
+        "Ipswich",
+        "Odegaard",
+        "scores",
+        "brace",
+        "beat"
+      ],
+      "summary": "FREE TO WATCH: Highlights from Arsenal&#8217;s match against Ipswich Town in the Premier League.",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Palace score 99th-min equaliser in eight-goal thriller at Brentford",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/brentford-vs-crystal-palace/report/559626",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:00:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Brentford",
+        "Crystal Palace",
+        "Palace",
+        "score",
+        "equaliser",
+        "eight"
+      ],
+      "summary": "Axel Disasi scored in the ninth minute of added time as Crystal Palace earned a remarkable point in a 4-4 draw at Brentford.",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Ten-man Forest beat Fulham to raise pressure on Arbeloa",
+      "title_cn": "",
+      "url": "https://www.skysports.com/watch/video/13629442/nottingham-forest-1-0-fulham-premier-league-highlights",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:18:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Fulham",
+        "Nottingham Forest",
+        "Forest",
+        "beat",
+        "raise",
+        "pressure"
+      ],
+      "summary": "FREE TO WATCH: Highlights from Nottingham Forest&#8217;s match against Fulham in the Premier League.",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "4-4! Frank's Palace salvage LATE point at Brentford in thriller",
+      "title_cn": "",
+      "url": "https://www.skysports.com/watch/video/13629464/brentford-4-4-crystal-palace-premier-league-highlights",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:32:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Brentford",
+        "Crystal Palace",
+        "Frank",
+        "Palace",
+        "salvage",
+        "LATE"
+      ],
+      "summary": "Highlights from the Premier League match between Brentford and Crystal Palace.",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2027-01-02T16:55:06+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Arsenal",
+        "Brighton",
+        "Manchester United",
+        "entertainers",
+        "becoming",
+        "closest"
+      ],
+      "summary": "Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "New year but same defensive issues as Man Utd bring up a half century",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2027-01-02T16:45:54+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Brighton",
+        "Manchester United",
+        "Man Utd",
+        "year",
+        "same",
+        "defensive"
+      ],
+      "summary": "Manchester United head coach Mauricio Pochettino says he needs new signings who can stay fit after losing three defenders to injury in the 24 hours before his side's 4-2 defeat at Brighton.",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Nyoni gave Liverpool 'rhythm and control' - Iraola",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2027-01-02T17:26:11+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Liverpool",
+        "Nyoni",
+        "gave",
+        "rhythm",
+        "control",
+        "Iraola"
+      ],
+      "summary": "Liverpool manager Andoni Iraola praises the impact of teenager Trey Nyoni, who came off the bench to score in a 2-1 win over Coventry City at Anfield in the Premier League.",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Hull return to winning ways after Ajayi header deflates struggling Sunderland",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2027/jan/02/sunderland-hull-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T17:08:50+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Everton",
+        "Manchester United",
+        "Hull",
+        "return",
+        "winning",
+        "ways"
+      ],
+      "summary": "Sunderland 0-1 Hull City (Ajayi 50) Defender scores only goal at Stadium of Light Sunderland’s season is turning into an unwanted game of snakes and ladders. A Boxing Day win at Everton bolstered hopes of escaping a relegation skirmish but Wednesday’s defeat at Manchester United and this reverse hav",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Bizarre moment Aston Villa star Alysson CATCHES ball before it goes out of play as fans gasp ‘why’s he not been carded?’",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41599502/aston-villa-star-alysson-catches-ball-before-goes-out/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T18:04:41+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Aston Villa",
+        "Bournemouth",
+        "Bizarre",
+        "moment",
+        "Aston",
+        "Villa"
+      ],
+      "summary": "ASTON VILLA star Alysson left fans baffled after CATCHING the ball while it was still in play against Bournemouth. And the Brazilian winger escaped a potentially costly booking which would have landed him a one-match suspension. The bizarre incident occurred just six minutes into the Premier League ",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Liverpool suffer Jeremy Jacquet injury blow as ace forced off vs Coventry in latest defensive worry for Andoni Iraola",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41598785/liverpool-suffer-jeremy-jacquet-injury-blow/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:59:04+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Liverpool",
+        "suffer",
+        "Jeremy",
+        "Jacquet",
+        "injury",
+        "blow"
+      ],
+      "summary": "LIVERPOOL have been dealt another defensive injury blow after Jeremy Jacquet was forced off against Coventry. The Frenchman appeared to pull his hamstring in the closing stages of Saturday's Premier League clash at Anfield. Jacquet, 21, was unable to continue and was replaced by Joe Gomez in the 84t",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Arsenal 2 Ipswich 0: Two-goal Odegaard scores straight from corner after Walton’s horror keeper blunder",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41597773/odegaard-scores-corner-arsenal-ipswich/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:53:21+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Arsenal",
+        "Chelsea",
+        "Ipswich",
+        "Bournemouth",
+        "goal",
+        "Odegaard"
+      ],
+      "summary": "MARTIN ODEGAARD is making a habit of rescuing Arsenal from embarrassment. The Arsenal captain’s two goals spared the champions’ blushes against relegation-battling Ipswich. Odegaard is Arsenal’s top goalscorer this season and has popped up with match-winning strikes against Bournemouth, Chelsea and ",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "Pellegrino hat-trick helps Fiorentina STUN Serie A leaders Lazio",
+      "title_cn": "",
+      "url": "https://www.skysports.com/watch/video/13629465/fiorentina-5-2-lazio-serie-a-highlights",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:35:00+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Pellegrino",
+        "trick",
+        "helps",
+        "Fiorentina",
+        "STUN",
+        "Serie"
+      ],
+      "summary": "Highlights of the Serie A match between Fiorentina and Lazio.",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
+      "title": "European football: Fiorentina stun leaders Lazio; Atlético edge past Rayo",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2027/jan/02/european-football-fiorentina-lazio-roma-barcelona-milan",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T16:41:11+00:00",
+      "score": 20.0,
+      "keywords": [
+        "European",
+        "football",
+        "Fiorentina",
+        "stun",
+        "leaders",
+        "Lazio"
+      ],
+      "summary": "Pellegrino stars in 5-2 win to end Lazio’s unbeaten run Atlético Madrid beat local rivals Rayo Vallecano 2-1 Lazio ’s unbeaten start in the Serie A came to an abrupt end on Saturday as the leaders crashed to a 5-2 defeat at Fiorentina . Lazio had emerged as surprise title contenders after winning 13",
+      "summary_cn": "",
+      "fetched_at": "2027-01-02T18:09:53.926760+00:00"
+    },
+    {
       "title": "Ipswich reject Forest's bid for defender Davis",
       "title_cn": "",
       "url": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
@@ -39170,600 +39770,6 @@
       "summary": "WEREWOLF costumes are in short supply at this time of year - but James Trafford served up an even bigger Halloween howler. The Leeds goalkeeper’s short pass out towards Ao Tanaka in the 31st minute truly was a shocking misjudgment. And he was powerless to prevent interceptor Justin Kluivert squaring",
       "summary_cn": "",
       "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Michael Carrick gives blunt update on future as he faces Man Utd sack after setting unwanted record with Chelsea defeat",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40870168/michael-carrick-man-utd-future-chelsea-loss/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-31T16:55:30+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Chelsea",
-        "Manchester United",
-        "Man Utd",
-        "Michael Carrick",
-        "Carrick",
-        "Michael"
-      ],
-      "summary": "MICHAEL CARRICK is confident he will remain in charge of Manchester United on Tuesday despite his nightmare run continuing. The Red Devils are now nine games without a win after a desperate defeat at Chelsea, which saw Lisandro Martinez sent off for a reckless elbow. It is United's worst start to a ",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "‘Absolute disgrace’ – Peter Schmeichel savages Martinez over Chelsea red card as Man Utd legend gasps ‘I have no words’",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40869380/peter-schmeichel-savages-martinez-red-card-chelsea/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-31T16:08:36+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Chelsea",
-        "Manchester United",
-        "Man Utd",
-        "Michael Carrick",
-        "given",
-        "savage"
-      ],
-      "summary": "PETER SCHMEICHEL slammed Lisandro Martinez after Manchester United's loss to Chelsea. The Argentine defender was given the nod alongside Harry Maguire in the Red Devils' defence as Michael Carrick tried to get the side's nightmare season back on track. But there was no escape from the misery to be f",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Man Utd’s horror run laid bare as Michael Carrick breaks awful 38-year record after brutal Chelsea defeat and faces chop",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40868996/michael-carrick-chelsea-defeat-record-nine-games-man-utd/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-31T15:43:58+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Chelsea",
-        "Manchester United",
-        "Man Utd",
-        "Michael Carrick",
-        "Carrick",
-        "horror"
-      ],
-      "summary": "MICHAEL CARRICK suffered his third loss in a row on Saturday, but it was also his NINTH successive game without a win as Manchester United manager. It is the first time United have gone nine games without victory for nearly 40 YEARS, as the pressure piles on the ex-midfielder. You have to trace all ",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Lankshear scores twice in Boro win",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/middlesbrough-vs-charlton-athletic/report/560645",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-31T17:15:00+00:00",
-      "score": 26.0,
-      "keywords": [
-        "Charlton",
-        "Lankshear",
-        "scores",
-        "twice",
-        "Boro"
-      ],
-      "summary": "In-form Will Lankshear bagged a brace as Middlesbrough maintained their position at the Championship summit with a comprehensive 3-0 victory over Charlton at the Riverside.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Chelsea capitalise on second-half implosion to defeat 10-man Man Utd",
-      "title_cn": "",
-      "url": "https://www.skysports.com/watch/video/13606146/chelsea-2-0-manchester-united-premier-league-highlights",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-31T17:15:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Chelsea",
-        "Manchester United",
-        "Man Utd",
-        "capitalise",
-        "second",
-        "half"
-      ],
-      "summary": "FREE TO WATCH: Highlights from Chelsea&#8217;s match against Manchester United in the Premier League.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Fans turn on Nuno after West Ham lose at home to West Brom",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/west-ham-united-vs-west-bromwich-albion/report/560652",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-31T17:15:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "West Ham",
-        "Fans",
-        "turn",
-        "Nuno",
-        "West",
-        "lose"
-      ],
-      "summary": "West Ham head coach Nuno Espirito Santo was feeling the heat after West Brom's stylish 3-1 win at the London Stadium left the Sky Bet Championship promotion favourites six points off the pace in eighth place.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Fer Lopez strikes in Wolves win",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/wolverhampton-wanderers-vs-cardiff-city/report/560653",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-31T17:15:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Wolves",
-        "Lopez",
-        "strikes"
-      ],
-      "summary": "Headed goals from Fer Lopez, Adam Armstrong and Ladislav Krejci helped Wolves beat Cardiff 3-0 in the Sky Bet Championship at Molineux.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Enciso stunner earns Ipswich a draw in a thriller at Hull",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/hull-city-vs-ipswich-town/report/559529",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-31T17:00:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Ipswich",
-        "Enciso",
-        "stunner",
-        "earns",
-        "draw",
-        "thriller"
-      ],
-      "summary": "Julio Enciso produced a moment of magic to rescue Ipswich a point in a thrilling 2-2 draw at Hull, whose wait for a Premier League victory stretched to seven games despite a spirited second-half fightback.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Bournemouth punish Trafford horror error to sink Leeds",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/bournemouth-vs-leeds-united/report/559525",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-31T17:00:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Bournemouth",
-        "punish",
-        "Trafford",
-        "horror",
-        "error",
-        "sink"
-      ],
-      "summary": "Bournemouth made it six wins on the spin in all competitions without conceding as they beat toothless Leeds 2-0.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Southampton thump four past QPR",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/southampton-vs-queens-park-rangers/report/560649",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-31T17:15:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Southampton",
-        "thump",
-        "four",
-        "past"
-      ],
-      "summary": "Cameron Bragg scored the first Championship goal of his career as Southampton made it 17 home league matches in a row without losing with a 4-1 victory over QPR.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Ayari on target as Brighton stun Manchester City to close gap on leaders",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/2026/oct/31/manchester-city-brighton-premier-league-match-report",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-10-31T16:59:12+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Brighton",
-        "Manchester City",
-        "Ayari",
-        "target",
-        "stun",
-        "Manchester"
-      ],
-      "summary": "Manchester City have lost two consecutive league games but no alarm should be sounded. Enzo Maresca’s fast-passing team were defeated on Saturday because Yasin Ayari took one of Brighton’s rare chances, the 11th-minute winner deriving from what appeared a wrongly awarded free-kick for Elliot Anderso",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Tottenham v Crystal Palace: Premier League – live",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/live/2026/oct/31/tottenham-v-crystal-palace-premier-league-live",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-10-31T17:21:49+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Crystal Palace",
-        "Tottenham",
-        "Crystal",
-        "Palace",
-        "Premier",
-        "League"
-      ],
-      "summary": "⚽ Updates on the 5.30pm GMT kick-off in north London ⚽ Football Daily | Premier League table | Email Niall This is a north-south London derby, but Google Maps tells me it takes an hour and a half to go from Selhurst Park to here on public transport. Are there any longer away trips to a venue in the ",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Brentford capitalise as Nottingham Forest’s attacking struggles continue",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/2026/oct/31/brentford-nottingham-forest-premier-league-match-report",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-10-31T17:09:34+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Brentford",
-        "Nottingham Forest",
-        "Forest",
-        "capitalise",
-        "Nottingham",
-        "attacking"
-      ],
-      "summary": "Poor Nottingham Forest. And, especially, poor Nikola Milenkovic. It would be unfair to say that Brentford fluked a win in the 100th Premier League game at the Getch Community Stadium but Forest had 15 shots to their six and have every right to wonder why luck has deserted them so absolutely this sea",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Hull 2 Ipswich 2: Oli McBurnie and Julio Enciso on target again as plucky pair trade timely blows to share points",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40870804/oli-mcburnie-julio-enciso-hull-ipswich-draw-result/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-31T17:24:47+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Ipswich",
-        "Hull",
-        "McBurnie",
-        "Julio",
-        "Enciso",
-        "target"
-      ],
-      "summary": "Hull showed fight to avoid another fright and pick up a fifth Premier League draw in seven winless games. It looked to be another horror show for the Tigers when Florentino’s first goal in English football put Ipswich ahead. With 13 defeats on Halloween they have the most of any side in Football Lea",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Brentford 2 Nottingham Forest 0: Pressure grows for Oliver Glasner as new club suffer fourth defeat in five outings",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40870818/oliver-glasner-nottingham-forest-brentford-nikola-milenkovic/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-31T17:20:13+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Brentford",
-        "Nottingham Forest",
-        "Forest",
-        "Nottingham",
-        "Pressure",
-        "grows"
-      ],
-      "summary": "NIKOLA MILENKOVIC became only the sixth different Forest player to score a Premier League goal this season - but sadly it was into his own net. And the Serbian defender’s day went downhill from there as he also got the final touch before Brentford sealed a precious home win that keeps them in touch ",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Man City 0 Brighton 1: City stunned as Yasin Ayari’s winner blows Premier League title race wide open",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40870231/enzo-maresca-frustrated-arsenal-brighton-city/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-31T16:53:17+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Brighton",
-        "Man City",
-        "City",
-        "stunned",
-        "Yasin",
-        "Ayari"
-      ],
-      "summary": "FABIAN HURZELER and Yasin Ayari enjoyed sweet revenge in this battling victory less than 72 hours after suffering Etihad heartache. Brighton departed late on Wednesday night on the wrong end of a Carabao Cup shoot-out after leading twice, Ayari missing one of the penalties. But if they had no luck i",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Championship game halted as medics urgently summoned by players to attend fan in stands",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40870206/championship-medics-fan-wolves-cardiff-jose-sa/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-31T16:45:48+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Wolves",
-        "Championship",
-        "game",
-        "halted",
-        "medics",
-        "urgently"
-      ],
-      "summary": "THE CHAMPIONSHIP match between Wolves and Cardiff was suddenly halted due to a medical emergency at the Molineux stands. Medical personnel from both EFL sides rushed to attend to a fan located behind the home side's keeper Jose Sa's goalposts. Play was stopped on 28 minutes by the referee as medics ",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Zaman century propels Pakistan to win against Sri Lanka in tri-series final",
-      "title_cn": "",
-      "url": "https://www.skysports.com/cricket/news/12040/13606240/pakistan-vs-sri-lanka-fakhar-zaman-century-propels-hosts-to-three-wicket-win-in-tri-series-final",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-31T16:59:00+00:00",
-      "score": 20.0,
-      "keywords": [
-        "Zaman",
-        "century",
-        "propels",
-        "Pakistan",
-        "against",
-        "Lanka"
-      ],
-      "summary": "Opener Fakhar Zaman overcame a bruised knee and a lean run to score 127 and lead Pakistan past Sri Lanka by three wickets in the final of the one-day international cricket tri-series on Saturday.&#160;",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Celestini earns a point in first Burnley game",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/burnley-vs-portsmouth/report/560643",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-31T17:15:00+00:00",
-      "score": 20.0,
-      "keywords": [
-        "Celestini",
-        "earns",
-        "point",
-        "first",
-        "Burnley",
-        "game"
-      ],
-      "summary": "Fabio Celestini's tenure as Burnley head coach began with a disappointing 0-0 Championship draw against Portsmouth at Turf Moor as the Clarets failed to capitalise on their first-half advantage.",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "World Cup’s sexiest fan Ivana Knoll puts on busty display during DJ set before posing in tiny black bikini",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40869033/ivana-knoll-dj-tiny-bikini-world-cup-croatia/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-31T15:42:57+00:00",
-      "score": 20.0,
-      "keywords": [
-        "World",
-        "sexiest",
-        "Ivana",
-        "Knoll",
-        "puts",
-        "busty"
-      ],
-      "summary": "IVANA KNOLL took social media by storm once more with another series of glam pics following her latest DJ set. Ivana, 34, went viral during the 2022 World Cup when she attended her beloved Croatia's matches with a series of busty displays in Qatar. That led to her being dubbed the World Cup's Sexies",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T17:37:06.951431+00:00"
-    },
-    {
-      "title": "Fernandes restored to Man Utd line-up as Estevao starts for Chelsea LIVE!",
-      "title_cn": "",
-      "url": "https://www.skysports.com/football/chelsea-vs-manchester-united/live/559527",
-      "source": "Sky Sports",
-      "tier": 2,
-      "published": "2026-10-31T10:35:00+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Chelsea",
-        "Man Utd",
-        "Fernandes",
-        "restored",
-        "line",
-        "Estevao"
-      ],
-      "summary": "",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T12:07:37.452024+00:00"
-    },
-    {
-      "title": "Alan Shearer reveals he turned down Championship manager job before becoming BBC pundit on MOTD",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40867021/alan-shearer-newcastle-manager-job-cardiff-city-bbc/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-31T12:02:58+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Newcastle",
-        "Alan Shearer",
-        "Shearer",
-        "Alan",
-        "reveals",
-        "turned"
-      ],
-      "summary": "NEWCASTLE legend and BBC pundit Alan Shearer has spilled the beans on a job he turned down after getting relegated with Newcastle. The ex-striker decided enough was enough after he watched his boyhood club relegated from the dugout in 2009. Shearer, whose daughters both got married recently, came in",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T12:07:37.452024+00:00"
-    },
-    {
-      "title": "Why is Cole Palmer not suspended for Chelsea vs Man Utd?",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40831420/why-cole-palmer-not-suspended-chelsea-vs-man-utd/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-31T11:12:00+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Chelsea",
-        "Manchester United",
-        "Tottenham",
-        "Man Utd",
-        "Palmer",
-        "Cole"
-      ],
-      "summary": "CHELSEA fans will be jumping for joy after finding out that Cole Palmer has dodged a suspension for this afternoon's clash against Manchester United. The Blues talisman picked up the first red card of his senior career during last weekend's 2-0 defeat to Tottenham. CHELSEA VS MAN UTD LIVE Referee Ch",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T12:07:37.452024+00:00"
-    },
-    {
-      "title": "Chelsea v Manchester United: Premier League – live",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/live/2026/oct/31/chelsea-v-manchester-united-premier-league-live",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-10-31T11:51:07+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Chelsea",
-        "Manchester United",
-        "Manchester",
-        "United",
-        "Premier",
-        "League"
-      ],
-      "summary": "⚽ Updates on the 12.30pm GMT kick-off in west London ⚽ Football Daily | Goalscorers | Live Scores | Email Scott Chelsea can reclaim fourth spot with a win this afternoon. Things are possibly not quite as bad as I painted them in the preamble. Erm. But vibes are vibes, and you get the gist. Meanwhile",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T12:07:37.452024+00:00"
-    },
-    {
-      "title": "Chelsea v Manchester United buildup, Premier League, WSL and more – matchday live",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/live/2026/oct/31/chelsea-v-manchester-united-buildup-premier-league-wsl-and-more-matchday-live",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-10-31T11:54:44+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Chelsea",
-        "Manchester United",
-        "Manchester",
-        "United",
-        "buildup",
-        "Premier"
-      ],
-      "summary": "⚽ All the latest as we build up to Saturday’s games ⚽ Ten things to look out for | Fixtures | Mail Billy Here is the article in question and a snippet of Andy’s stat action … Mac Allister’s sense of responsibility extends to implementing Iraola’s instructions for his new team. Figures from Opta show",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T12:07:37.452024+00:00"
-    },
-    {
-      "title": "Why is there only one Premier League match on Sunday?",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40846252/why-one-premier-league-match-sunday/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-31T11:30:00+00:00",
-      "score": 25.0,
-      "keywords": [
-        "Arsenal",
-        "Liverpool",
-        "only",
-        "Premier",
-        "League",
-        "match"
-      ],
-      "summary": "THIS Sunday is not so super with just one Premier League fixture scheduled. That said, it is a big one as champions Arsenal make the trip to Liverpool. The Gunners will be looking to bounce back from their humiliating Carabao Cup exit to League Two Fleetwood on Tuesday night. Arsenal have not won at",
-      "summary_cn": "",
-      "fetched_at": "2026-10-31T12:07:37.452024+00:00"
-    },
-    {
-      "title": "Villa to sue Carragher over 'unacceptable insults'",
-      "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqd09p3kppyvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "tier": 2,
-      "published": "2026-10-30T23:05:45+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Aston Villa",
-        "Jamie Carragher",
-        "Carragher",
-        "Villa",
-        "unacceptable",
-        "insults"
-      ],
-      "summary": "Aston Villa say they will initiate legal action against Jamie Carragher over what the club branded as \"unacceptable insults\".",
-      "summary_cn": "",
-      "fetched_at": "2026-10-30T23:36:18.974998+00:00"
-    },
-    {
-      "title": "Carrick tells players ‘hard truth’ in attempt to turn Manchester United’s season around",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/2026/oct/30/michael-carrick-tells-players-hard-truth-manchester-united",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-10-30T22:30:25+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Manchester United",
-        "Carrick",
-        "Michael Carrick",
-        "tells",
-        "players",
-        "hard"
-      ],
-      "summary": "Head coach reflects on ‘not always rosy’ conversations Players ‘hurting’ after eight games without a win Michael Carrick said he has had difficult conversations with the Manchester United hierarchy and his players during their turbulent start to the season. United have not won in their past eight ga",
-      "summary_cn": "",
-      "fetched_at": "2026-10-30T23:36:18.974998+00:00"
-    },
-    {
-      "title": "Xabi Alonso rules out January loan move for Chelsea winger Estêvão Willian",
-      "title_cn": "",
-      "url": "https://www.theguardian.com/football/2026/oct/30/xabi-alonso-rules-out-january-loan-move-estevao-willian-chelsea-manchester-united-premier-league",
-      "source": "The Guardian",
-      "tier": 2,
-      "published": "2026-10-30T22:30:26+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Chelsea",
-        "Willian",
-        "young",
-        "Xabi",
-        "Alonso",
-        "rules"
-      ],
-      "summary": "‘No discussions about that … Everyone has to be ready’ Brazilian has started only twice in 11 games this season Xabi Alonso has ruled out a January move for Estêvão Willian but has said the Chelsea youngster must adapt to his style of play before earning a regular spot in the team. The debate around",
-      "summary_cn": "",
-      "fetched_at": "2026-10-30T23:36:18.974998+00:00"
-    },
-    {
-      "title": "‘It’s not always rosy’ – Michael Carrick reveals how talks with Wilcox and Berrada went amid horror Man Utd run",
-      "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/40865039/man-utd-michael-carrick-jason-wilcox-omar-berrada/",
-      "source": "The Sun",
-      "tier": 2,
-      "published": "2026-10-30T22:56:25+00:00",
-      "score": 31.0,
-      "keywords": [
-        "Manchester United",
-        "Man Utd",
-        "Wilcox",
-        "Carrick",
-        "Michael Carrick",
-        "always"
-      ],
-      "summary": "IT HAS allegedly been a week of “hard truths” at Manchester United. Six difficult days of airing out tensions, crunch talks at every level and frank exchanges in the name of the greater good. But there is one truth that nobody inside Old Trafford can talk their way around. Boss Michael Carrick needs",
-      "summary_cn": "",
-      "fetched_at": "2026-10-30T23:36:18.974998+00:00"
     }
   ]
 }

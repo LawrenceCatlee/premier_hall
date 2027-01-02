@@ -1,99 +1,573 @@
 {
-  "updated_at": "2027-01-02T11:16:19.496334+00:00",
+  "updated_at": "2027-01-02T18:09:53.966493+00:00",
   "items": [
     {
-      "title": "Ipswich reject Forest's bid for defender Davis",
+      "title": "Liverpool come from behind to beat Coventry in stoppage time",
       "title_cn": "",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
+      "url": "https://www.skysports.com/football/liverpool-vs-coventry-city/report/559630",
+      "source": "Sky Sports",
       "tier": 2,
-      "published": "2027-01-02T11:11:40+00:00",
-      "score": 31.0,
+      "published": "2027-01-02T17:00:00+00:00",
+      "score": 33.0,
       "keywords": [
-        "Ipswich",
-        "Nottingham Forest",
-        "Forest",
-        "Davis",
-        "reject",
-        "defender"
+        "Liverpool",
+        "come",
+        "behind",
+        "beat",
+        "Coventry",
+        "stoppage"
       ],
-      "summary": "Ipswich Town reject Nottingham Forest's bid of more than £20m for defender Leif Davis.",
+      "summary": "Liverpool completed a stunning second-half turnaround to beat Coventry City 2-1 at Anfield after falling behind to a goalkeeping howler from Alisson.",
       "summary_cn": ""
     },
     {
-      "title": "Brighton v Manchester United: Premier League – live",
+      "title": "Odegaard leads Arsenal to win over Ipswich as Benitez watches on",
       "title_cn": "",
-      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+      "url": "https://www.skysports.com/football/arsenal-vs-ipswich-town/report/559624",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:00:00+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Arsenal",
+        "Ipswich",
+        "Rafael",
+        "Odegaard",
+        "leads",
+        "Benitez"
+      ],
+      "summary": "Arsenal moved seven points clear at the top of the Premier League as Martin Odegaard's second-half double secured a 2-0 win over Ipswich in front of their incoming manager Rafael Benitez.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Forest heap misery on Fulham despite Delap red card",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/nottingham-forest-vs-fulham/report/559632",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:00:00+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Fulham",
+        "Nottingham Forest",
+        "Forest",
+        "Williams",
+        "Delap",
+        "heap"
+      ],
+      "summary": "Nottingham Forest beat Fulham 1-0 through Neco Williams&#8217; goal and even Liam Delap&#8217;s red card offered no reprieve for the beleaguered Alvaro Arbeloa.",
+      "summary_cn": ""
+    },
+    {
+      "title": "An out-of-the-blue appointment - will Benitez save Ipswich?",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqwyyjl0ll10o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2027-01-02T17:57:36+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Chelsea",
+        "Everton",
+        "Ipswich",
+        "Liverpool",
+        "Newcastle",
+        "Rafael"
+      ],
+      "summary": "Rafael Benitez was a shock appointment to fill Ipswich's vacant managerial role on Saturday - what challenge does the former Liverpool, Newcastle, Chelsea and Everton boss face?",
+      "summary_cn": ""
+    },
+    {
+      "title": "Bournemouth v Aston Villa: Premier League – live",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/bournemouth-v-aston-villa-premier-league-live",
       "source": "The Guardian",
       "tier": 2,
-      "published": "2027-01-02T11:00:47+00:00",
+      "published": "2027-01-02T17:59:37+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Aston Villa",
+        "Bournemouth",
+        "Young",
+        "Aston",
+        "Villa",
+        "Premier"
+      ],
+      "summary": "Premier League news from the 5.30pm GMT kick-off Live scores | Table | Follow us on Instagram | Mail Alex Marco Rose is asked about Eli Junior Kroupi’s absence on Sky. “I think it’s everywhere and always about the club and the team – and everyone has to understand it. Young players need sometimes a ",
+      "summary_cn": ""
+    },
+    {
+      "title": "Ødegaard double extends Arsenal lead with win over Ipswich as Benítez watches on",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2027/jan/02/arsenal-ipswich-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T17:06:46+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Arsenal",
+        "Brighton",
+        "Ipswich",
+        "Arteta",
+        "Mikel Arteta",
+        "Mikel"
+      ],
+      "summary": "Arsenal 2-0 Ipswich (Ødegaard 54 83) Midfielder’s second goal was direct from a corner Arsenal might be seven points clear of Brighton at the top of the Premier League but not everything is rosy in Mikel Arteta’s garden. After being booed off at half-time following a lacklustre first-half performanc",
+      "summary_cn": ""
+    },
+    {
+      "title": "Alexis Mac Allister snatches late comeback win for Liverpool against spirited Coventry",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2027/jan/02/liverpool-coventry-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T17:10:05+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Liverpool",
+        "Frank Lampard",
+        "Lampard",
+        "Alexis",
+        "Allister",
+        "snatches"
+      ],
+      "summary": "Liverpool 2-1 Coventry Trey Nyoni levels before hosts’ stoppage-time winner Frank Lampard did his best to remain upbeat after an encouraging Coventry display, but there was no disguising his despair in the face of a gut-wrenching late defeat. Another telling contribution from Trey Nyoni, plus a 91st",
+      "summary_cn": ""
+    },
+    {
+      "title": "Disasi’s last-gasp equaliser saves Crystal Palace in dramatic 4-4 draw at Brentford",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2027/jan/02/brentford-crystal-palace-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T17:11:19+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Brentford",
+        "Crystal Palace",
+        "matic",
+        "Disasi",
+        "last",
+        "gasp"
+      ],
+      "summary": "Defender scored deep into stoppage time to salvage a dramatic point having trailed 4-2 in the 87th minute New year, old haunts for Thomas Frank. Familiar failings, though just when the game was getting away from Crystal Palace, Axel Disasi, in the 99th minute scored an equaliser, redemption for a de",
+      "summary_cn": ""
+    },
+    {
+      "title": "Nottingham Forest hold on despite Delap red to pile pressure on Fulham’s Arbeloa",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2027/jan/02/nottingham-forest-fulham-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T17:29:53+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Fulham",
+        "Nottingham Forest",
+        "Forest",
+        "Robinson",
+        "Williams",
+        "Delap"
+      ],
+      "summary": "Nottingham Forest 1-0 Fulham (Williams 73) Delap sent off for two bookings just after goal Neco Williams’ second-half winner clinched Nottingham Forest’s home win against Fulham and cranked up the pressure on Álvaro Arbeloa. Williams pounced on a mistake by Antonee Robinson to lash home the only goa",
+      "summary_cn": ""
+    },
+    {
+      "title": "Arsenal player ratings: Martin Odegaard and Max Dowman shine but Mikel Merino unconvincing in deep role vs Ipswich",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41599269/arsenal-ratings-odegaard-dowman-merino/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T17:57:11+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Arsenal",
+        "Ipswich",
+        "Mikel",
+        "player",
+        "ratings",
+        "Martin"
+      ],
+      "summary": "ARSENAL continued their defence of the Premier League title with a routine win over Ipswich Town. The Gunners had Martin Odegaard to thank for the win as the captain popped up with a second half brace to down the Tractor Boys. The midfielder was helped by Max Dowman who picked up an assist on the...",
+      "summary_cn": ""
+    },
+    {
+      "title": "Brentford 4 Crystal Palace 4: Disasi nets equaliser in NINTH minute of injury time as Frank snatches point at old side",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41597449/thomas-frank-brentford-vs-crystal-palace-draw-4-4/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T17:07:24+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Brentford",
+        "Crystal Palace",
+        "given",
+        "Crystal",
+        "Palace",
+        "Disasi"
+      ],
+      "summary": "THOMAS FRANK was given a hero’s welcome by Brentford but was made to wait for the best gift of all with a priceless point. Having been told they were not fit to wear the shirt by visiting Crystal Palace fans as this crazy game looked like petering out into a miserable defeat, Frank’s team left...",
+      "summary_cn": ""
+    },
+    {
+      "title": "Liverpool 2 Coventry 1: Alexis MacAllister nets dramatic late winner to send Reds third in relegation blow for Lampard",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41597758/liverpool-beat-coventry-alexis-mac-allister-nyoni-torp/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:53:39+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Liverpool",
+        "Frank Lampard",
+        "matic",
+        "Lampard",
+        "Coventry",
+        "Alexis"
+      ],
+      "summary": "ALEXIS MAC ALLISTER headed home the late, late winner that eased Alisson’s agony and broke Sky Blue hearts. Frank Lampard will have believed a minute into injury time that he and his players would head home with a much-deserved point after Victor Torp grabbed the opener following a howler from Liver",
+      "summary_cn": ""
+    },
+    {
+      "title": "Man Utd lose THREE defenders as Pochettino makes urgent transfer demand after Brighton defeat",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41596393/mauricio-pochettino-demands-signings-after-united-defensive-crisis/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:48:47+00:00",
       "score": 31.0,
       "keywords": [
         "Brighton",
         "Manchester United",
-        "Barry",
-        "Manchester",
-        "United",
-        "Premier"
+        "Man Utd",
+        "Luke Shaw",
+        "lose",
+        "defenders"
       ],
-      "summary": "⚽ Premier League updates from the 12.30pm GMT kick-off ⚽ Live scores | Table | Follow us on Instagram | Mail Barry For Manchester United, Leny Yoro and Carlos Baleba remain sidelined with hamstring injuries, while Mason Mount is expected to miss “a few weeks” with an ankle injury. Benjamin Sesko, Ma",
+      "summary": "MANCHESTER UNITED lost three defenders within 24 hours of their 4-2 hammering by Brighton as Mauricio Pochettino demanded reinforcements in the current transfer window. Lisandro Martinez returned from a six-match absence at Brighton after Luke Shaw and Ayden Heaven were taken ill while Matthijs de L",
       "summary_cn": ""
     },
     {
-      "title": "Fleetwood say Neal sacked for ‘alleged discriminatory behaviour’; Calvert-Lewin on death threats – matchday live",
+      "title": "Nottingham Forest 1 Fulham 0: Delap SENT OFF for moment of madness after pulling Bassey’s hair after Williams goal",
       "title_cn": "",
-      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
-      "source": "The Guardian",
+      "url": "https://www.thesun.co.uk/sport/41598237/nottingham-forest-liam-delap-calvin-bassey-red-card-fulham/",
+      "source": "The Sun",
       "tier": 2,
-      "published": "2027-01-02T11:09:30+00:00",
+      "published": "2027-01-02T16:41:17+00:00",
       "score": 31.0,
       "keywords": [
-        "Virgil van Dijk",
-        "Declan Rice",
-        "Calvert-Lewin",
-        "Fleetwood",
+        "Fulham",
+        "Nottingham Forest",
+        "Forest",
+        "Williams",
+        "Delap",
+        "Nottingham"
+      ],
+      "summary": "LIAM DELAP was sent off after pulling Calvin Bassey's hair in a moment of madness. The Nottingham Forest striker was shown a second yellow card of the match after the tussle with the Fulham defender. The East Midlands side had taken the lead against the visitors in the 73rd minute, just one minute b",
+      "summary_cn": ""
+    },
+    {
+      "title": "Liverpool youngster Kieran Morrison, 20, discharged from hospital after tests due to heart palpitations",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41596240/liverpool-kieran-morrison-discharged-hospital-heart-palpitations/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:21:16+00:00",
+      "score": 31.0,
+      "keywords": [
+        "Liverpool",
+        "Morrison",
+        "young",
+        "youngster",
+        "Kieran",
+        "discharged"
+      ],
+      "summary": "LIVERPOOL youngster Kieran Morrison has been discharged from hospital after suffering heart palpitations. The 20-year-old winger - who is currently on loan at Sheffield Wednesday - gave fans a huge scare after he went down holding his chest against Huddersfield on New Year's Day. He was substituted ",
+      "summary_cn": ""
+    },
+    {
+      "title": "Harrison Neal issues 606-word statement after Cheltenham move & apologises for ‘stupid error’ that led to Fleetwood axe",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41597238/harrison-neal-fleetwood-cheltenham-transfer-statement/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:52:14+00:00",
+      "score": 28.0,
+      "keywords": [
+        "Harrison",
         "Neal",
-        "sacked"
+        "issues",
+        "word",
+        "statement",
+        "Cheltenham"
       ],
-      "summary": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Mail Dominic So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices? Is Virgil van Dijk a dishwasher because of his ability to clean everythi",
+      "summary": "HARRISON NEAL has issued a statement after fan backlash due to his move to Cheltenham. The controversial midfielder became a free agent after his contract at Fleetwood Town was terminated due to gross misconduct. The decision was announced on New Year's Eve, but Neal had a new club in the Robins on ",
       "summary_cn": ""
     },
     {
-      "title": "World Cup star heartbroken as wife, 24, is shot dead in armed attack just weeks after wedding",
+      "title": "Liverpool complete late comeback to secure victory over Coventry",
       "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/41593509/world-cup-jordy-alcivar-wife-shot-dead-armed-attack/",
-      "source": "The Sun",
+      "url": "https://www.skysports.com/watch/video/13629453/liverpool-2-1-coventry-city-premier-league-highlights",
+      "source": "Sky Sports",
       "tier": 2,
-      "published": "2027-01-02T11:10:46+00:00",
-      "score": 20.0,
+      "published": "2027-01-02T17:24:00+00:00",
+      "score": 25.0,
       "keywords": [
-        "World",
-        "star",
-        "heartbroken",
-        "wife",
-        "shot",
-        "dead"
+        "Liverpool",
+        "complete",
+        "late",
+        "comeback",
+        "secure",
+        "victory"
       ],
-      "summary": "WORLD CUP star Jordy Alcivar has been left heartbroken after his wife was brutally shot dead in a violent attack. Georka Heilyn Martinez Garcia, who married the Ecuador international in the final weeks of 2026, died at 7pm on New Year's Day. The football Wag was driving along the boardwalk in Alciva",
+      "summary": "Highlights from the Premier League match between Liverpool and Coventry.",
       "summary_cn": ""
     },
     {
-      "title": "Former EFL star, 24, cheats death in horror ‘drink-drive’ crash and pulled from burning wreckage with serious injuries",
+      "title": "Odegaard scores brace to beat Ipswich and put Arsenal seven clear",
       "title_cn": "",
-      "url": "https://www.thesun.co.uk/sport/41593444/hull-star-car-crash-yuriel-celi-hospital-drink-drive/",
+      "url": "https://www.skysports.com/watch/video/13629444/arsenal-2-0-ipswich-town-premier-league-highlights",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:19:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Arsenal",
+        "Ipswich",
+        "Odegaard",
+        "scores",
+        "brace",
+        "beat"
+      ],
+      "summary": "FREE TO WATCH: Highlights from Arsenal&#8217;s match against Ipswich Town in the Premier League.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Palace score 99th-min equaliser in eight-goal thriller at Brentford",
+      "title_cn": "",
+      "url": "https://www.skysports.com/football/brentford-vs-crystal-palace/report/559626",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:00:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Brentford",
+        "Crystal Palace",
+        "Palace",
+        "score",
+        "equaliser",
+        "eight"
+      ],
+      "summary": "Axel Disasi scored in the ninth minute of added time as Crystal Palace earned a remarkable point in a 4-4 draw at Brentford.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Ten-man Forest beat Fulham to raise pressure on Arbeloa",
+      "title_cn": "",
+      "url": "https://www.skysports.com/watch/video/13629442/nottingham-forest-1-0-fulham-premier-league-highlights",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:18:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Fulham",
+        "Nottingham Forest",
+        "Forest",
+        "beat",
+        "raise",
+        "pressure"
+      ],
+      "summary": "FREE TO WATCH: Highlights from Nottingham Forest&#8217;s match against Fulham in the Premier League.",
+      "summary_cn": ""
+    },
+    {
+      "title": "4-4! Frank's Palace salvage LATE point at Brentford in thriller",
+      "title_cn": "",
+      "url": "https://www.skysports.com/watch/video/13629464/brentford-4-4-crystal-palace-premier-league-highlights",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:32:00+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Brentford",
+        "Crystal Palace",
+        "Frank",
+        "Palace",
+        "salvage",
+        "LATE"
+      ],
+      "summary": "Highlights from the Premier League match between Brentford and Crystal Palace.",
+      "summary_cn": ""
+    },
+    {
+      "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2027-01-02T16:55:06+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Arsenal",
+        "Brighton",
+        "Manchester United",
+        "entertainers",
+        "becoming",
+        "closest"
+      ],
+      "summary": "Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?",
+      "summary_cn": ""
+    },
+    {
+      "title": "New year but same defensive issues as Man Utd bring up a half century",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2027-01-02T16:45:54+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Brighton",
+        "Manchester United",
+        "Man Utd",
+        "year",
+        "same",
+        "defensive"
+      ],
+      "summary": "Manchester United head coach Mauricio Pochettino says he needs new signings who can stay fit after losing three defenders to injury in the 24 hours before his side's 4-2 defeat at Brighton.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Nyoni gave Liverpool 'rhythm and control' - Iraola",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2027-01-02T17:26:11+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Liverpool",
+        "Nyoni",
+        "gave",
+        "rhythm",
+        "control",
+        "Iraola"
+      ],
+      "summary": "Liverpool manager Andoni Iraola praises the impact of teenager Trey Nyoni, who came off the bench to score in a 2-1 win over Coventry City at Anfield in the Premier League.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Hull return to winning ways after Ajayi header deflates struggling Sunderland",
+      "title_cn": "",
+      "url": "https://www.theguardian.com/football/2027/jan/02/sunderland-hull-premier-league-match-report",
+      "source": "The Guardian",
+      "tier": 2,
+      "published": "2027-01-02T17:08:50+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Everton",
+        "Manchester United",
+        "Hull",
+        "return",
+        "winning",
+        "ways"
+      ],
+      "summary": "Sunderland 0-1 Hull City (Ajayi 50) Defender scores only goal at Stadium of Light Sunderland’s season is turning into an unwanted game of snakes and ladders. A Boxing Day win at Everton bolstered hopes of escaping a relegation skirmish but Wednesday’s defeat at Manchester United and this reverse hav",
+      "summary_cn": ""
+    },
+    {
+      "title": "Bizarre moment Aston Villa star Alysson CATCHES ball before it goes out of play as fans gasp ‘why’s he not been carded?’",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41599502/aston-villa-star-alysson-catches-ball-before-goes-out/",
       "source": "The Sun",
       "tier": 2,
-      "published": "2027-01-02T10:14:15+00:00",
+      "published": "2027-01-02T18:04:41+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Aston Villa",
+        "Bournemouth",
+        "Bizarre",
+        "moment",
+        "Aston",
+        "Villa"
+      ],
+      "summary": "ASTON VILLA star Alysson left fans baffled after CATCHING the ball while it was still in play against Bournemouth. And the Brazilian winger escaped a potentially costly booking which would have landed him a one-match suspension. The bizarre incident occurred just six minutes into the Premier League ",
+      "summary_cn": ""
+    },
+    {
+      "title": "Liverpool suffer Jeremy Jacquet injury blow as ace forced off vs Coventry in latest defensive worry for Andoni Iraola",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41598785/liverpool-suffer-jeremy-jacquet-injury-blow/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:59:04+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Liverpool",
+        "suffer",
+        "Jeremy",
+        "Jacquet",
+        "injury",
+        "blow"
+      ],
+      "summary": "LIVERPOOL have been dealt another defensive injury blow after Jeremy Jacquet was forced off against Coventry. The Frenchman appeared to pull his hamstring in the closing stages of Saturday's Premier League clash at Anfield. Jacquet, 21, was unable to continue and was replaced by Joe Gomez in the 84t",
+      "summary_cn": ""
+    },
+    {
+      "title": "Arsenal 2 Ipswich 0: Two-goal Odegaard scores straight from corner after Walton’s horror keeper blunder",
+      "title_cn": "",
+      "url": "https://www.thesun.co.uk/sport/41597773/odegaard-scores-corner-arsenal-ipswich/",
+      "source": "The Sun",
+      "tier": 2,
+      "published": "2027-01-02T16:53:21+00:00",
+      "score": 25.0,
+      "keywords": [
+        "Arsenal",
+        "Chelsea",
+        "Ipswich",
+        "Bournemouth",
+        "goal",
+        "Odegaard"
+      ],
+      "summary": "MARTIN ODEGAARD is making a habit of rescuing Arsenal from embarrassment. The Arsenal captain’s two goals spared the champions’ blushes against relegation-battling Ipswich. Odegaard is Arsenal’s top goalscorer this season and has popped up with match-winning strikes against Bournemouth, Chelsea and ",
+      "summary_cn": ""
+    },
+    {
+      "title": "Pellegrino hat-trick helps Fiorentina STUN Serie A leaders Lazio",
+      "title_cn": "",
+      "url": "https://www.skysports.com/watch/video/13629465/fiorentina-5-2-lazio-serie-a-highlights",
+      "source": "Sky Sports",
+      "tier": 2,
+      "published": "2027-01-02T17:35:00+00:00",
       "score": 20.0,
       "keywords": [
-        "Former",
-        "star",
-        "cheats",
-        "death",
-        "horror",
-        "drink"
+        "Pellegrino",
+        "trick",
+        "helps",
+        "Fiorentina",
+        "STUN",
+        "Serie"
       ],
-      "summary": "A FORMER Hull City player is under police guard in hospital after cheating death in a horror “drink-drive” crash. Yuriel Celi was pulled from the burning wreckage of his car by brave cyclists after smashing into a post. The Peruvian, an ex-international who joined the Tigers in 2023 but left two yea",
+      "summary": "Highlights of the Serie A match between Fiorentina and Lazio.",
+      "summary_cn": ""
+    },
+    {
+      "title": "Listen: Off the Ball with reaction to Premiership action",
+      "title_cn": "",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "tier": 2,
+      "published": "2027-01-02T19:00:00+00:00",
+      "score": 20.0,
+      "keywords": [
+        "Listen",
+        "Ball",
+        "reaction",
+        "Premiership",
+        "action"
+      ],
+      "summary": "The most petty and ill-informed football show on radio.",
       "summary_cn": ""
     }
   ]
